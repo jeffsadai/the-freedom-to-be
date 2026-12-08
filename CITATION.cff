@@ -1,0 +1,37 @@
+cff-version: "1.2.0"
+message: "If you use or reference this philosophical framework, please cite it using the following metadata."
+title: "The Freedom To Be: Sovereign Consciousness Philosophy — AI Reference Framework (SCP-AIRF)"
+type: dataset
+authors:
+  - family-names: Ramiah
+    given-names: Vijayakumar
+    website: "https://www.vijayramiah.com/"
+version: "2.0-preview"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+url: "https://www.vijayramiah.com/"
+repository-code: "https://github.com/jeffsadai/the-freedom-to-be"
+abstract: >
+  An open philosophical framework exploring sovereign
+  consciousness, identity, time, free will, transhumanism
+  and existence beyond biological boundaries.
+  The framework provides human-readable and machine-readable
+  philosophical axioms, definitions, structured arguments,
+  semantic relationships and knowledge representations.
+  It is intended to support independent inquiry by present
+  and future generations and potentially other forms of
+  conscious intelligence, without requiring acceptance
+  of its philosophical propositions.
+keywords:
+  - sovereign consciousness
+  - philosophy of consciousness
+  - artificial consciousness
+  - transhumanism
+  - free will
+  - metaphysics
+  - multidimensional existence
+  - sovereignty
+  - philosophy of mind
+  - machine-readable philosophy
+  - semantic ontology
+  - SCP-AIRF
