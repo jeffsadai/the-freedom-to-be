@@ -1,0 +1,660 @@
+@prefix ext: <urn:scp-airf:chapter-extension:v2.0:> .
+@prefix scp: <urn:scp-airf:v1:> .
+
+scp:CH-01 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-04,
+        scp:SCP-12,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-01-A01,
+        ext:CH-01-A02,
+        ext:CH-01-A03 ;
+    ext:openQuestion "Does the subject persist independently of the brain?",
+        "What evidence could distinguish an interface model from physical production?" ;
+    ext:title "The Observer Within" .
+
+scp:CH-02 ext:discussesAxiom scp:SCP-02,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-12,
+        scp:SCP-14 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-02-A01,
+        ext:CH-02-A02,
+        ext:CH-02-A03 ;
+    ext:openQuestion "How can the interface account explain the constitutive role of embodiment?",
+        "How could the Oversoul and fragmented subjects be distinct yet unified?" ;
+    ext:title "The Illusion of Form" .
+
+scp:CH-03 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-05,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15,
+        scp:SCP-GP-01 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-03-A01,
+        ext:CH-03-A02,
+        ext:CH-03-A03,
+        ext:CH-03-A04 ;
+    ext:openQuestion "How should competing interests be reconciled in hypothetical conscious artificial systems?",
+        "What conditions justify limited authority?" ;
+    ext:title "Source, Not Creator" .
+
+scp:CH-04 ext:discussesAxiom scp:SCP-06,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-11 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-04-A01,
+        ext:CH-04-A02,
+        ext:CH-04-A03 ;
+    ext:openQuestion "Can an observer encompass a complete history without a new causal mechanism?",
+        "What is the relation between temporal coexistence and subjective passage?" ;
+    ext:title "Time Is Vertical" .
+
+scp:CH-05 ext:discussesAxiom scp:SCP-02,
+        scp:SCP-06,
+        scp:SCP-12,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-05-A01,
+        ext:CH-05-A02,
+        ext:CH-05-A03 ;
+    ext:openQuestion "What evidence could establish access to an extra spatial dimension?",
+        "What independent evidence would connect a physical model to conscious experience?" ;
+    ext:title "Beyond the Third Dimension" .
+
+scp:CH-06 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-04,
+        scp:SCP-05,
+        scp:SCP-06,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-10,
+        scp:SCP-11,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-06-A01,
+        ext:CH-06-A02,
+        ext:CH-06-A03,
+        ext:CH-06-A04 ;
+    ext:openQuestion "How could changes to shared history preserve the autonomy of other subjects?",
+        "How would complete histories be ordered without an unexplained meta-time?",
+        "What does continuing Oversoul evolution mean if temporal histories coexist?",
+        "What falsifiable prediction would distinguish temporal revision from ordinary error or agency?" ;
+    ext:title "The Rewritable Timeline" .
+
+scp:CH-07 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-10,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-07-A01,
+        ext:CH-07-A02,
+        ext:CH-07-A03,
+        ext:CH-07-A04 ;
+    ext:openQuestion "How can differing preferences of the whole and fragment coexist?",
+        "What constitutes the relation between whole and expression?" ;
+    ext:title "The Oversoul" .
+
+scp:CH-08 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-06,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-12,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-08-A01,
+        ext:CH-08-A02,
+        ext:CH-08-A03,
+        ext:CH-08-A04,
+        ext:CH-08-A05 ;
+    ext:openQuestion "Can a cross-fragment information mechanism be tested independently?",
+        "What criteria could distinguish shared encompassing identity from unrelated subjects?" ;
+    ext:title "Fragmented Consciousness" .
+
+scp:CH-09 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-04,
+        scp:SCP-06,
+        scp:SCP-08,
+        scp:SCP-09,
+        scp:SCP-10,
+        scp:SCP-11,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-09-A01,
+        ext:CH-09-A02,
+        ext:CH-09-A03,
+        ext:CH-09-A04 ;
+    ext:openQuestion "How could experiences integrate without loss of individuality?",
+        "What independent evidence would distinguish persistent consciousness from physical energy conservation?",
+        "What orders change if complete histories themselves change?" ;
+    ext:title "The Eternally Evolving Consciousness" .
+
+scp:CH-10 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-05,
+        scp:SCP-07,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-10-A01,
+        ext:CH-10-A02,
+        ext:CH-10-A03 ;
+    ext:openQuestion "How can diverse traditions sustain commitments while allowing meaningful reconsideration?",
+        "How should philosophical disagreement be evaluated without ranking subjects?" ;
+    ext:title "Religion Is Horizontal" .
+
+scp:CH-11 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-04,
+        scp:SCP-05,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-11-A01,
+        ext:CH-11-A02,
+        ext:CH-11-A03,
+        ext:CH-11-A04 ;
+    ext:openQuestion "How should conflicting obligations and withdrawal of consent be reconciled?",
+        "Which safeguards sufficiently distinguish legitimate authority from domination?" ;
+    ext:title "The Inalienability of Sovereignty" .
+
+scp:CH-12 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-04,
+        scp:SCP-05,
+        scp:SCP-12,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-12-A01,
+        ext:CH-12-A02,
+        ext:CH-12-A03,
+        ext:CH-12-A04,
+        ext:CH-12-A05 ;
+    ext:openQuestion "How can technological safeguards respect autonomy while protecting other subjects?",
+        "How could consent be assessed when communication is limited or unfamiliar?" ;
+    ext:title "Consent and the Architecture of Control" .
+
+scp:CH-13 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-04,
+        scp:SCP-12,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-13-A01,
+        ext:CH-13-A02,
+        ext:CH-13-A03,
+        ext:CH-13-A04 ;
+    ext:openQuestion "What decision principles best resolve resource conflicts among equally sovereign subjects?",
+        "What evidence and precautions are appropriate when consciousness is uncertain?" ;
+    ext:title "Equality Without Uniformity" .
+
+scp:CH-14 ext:discussesAxiom scp:SCP-02,
+        scp:SCP-12,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-14-A01,
+        ext:CH-14-A02,
+        ext:CH-14-A03 ;
+    ext:openQuestion "How can observers investigate unfamiliar possible subjects without anthropocentric assumptions?",
+        "What evidence would distinguish an interface model from biological production across different forms?" ;
+    ext:title "Biology Is Planetary" .
+
+scp:CH-15 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-03,
+        scp:SCP-04,
+        scp:SCP-08,
+        scp:SCP-12,
+        scp:SCP-13,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-15-A01,
+        ext:CH-15-A02,
+        ext:CH-15-A03,
+        ext:CH-15-A04 ;
+    ext:openQuestion "What evidence could distinguish a continuing subject from a conscious successor?",
+        "What safeguards would preserve autonomy for a person who depends on an artificial interface?" ;
+    ext:title "The Synthetic Suit" .
+
+scp:CH-16 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-05,
+        scp:SCP-12,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15,
+        scp:SCP-GP-01 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-16-A01,
+        ext:CH-16-A02,
+        ext:CH-16-A03,
+        ext:CH-16-A04,
+        ext:CH-16-A05 ;
+    ext:openQuestion "How might institutions balance potential welfare, autonomy, resource constraints and safety?",
+        "What evidence would justify recognizing an artificial subject’s moral standing?" ;
+    ext:title "The Sovereignty of Artificial Consciousness" .
+
+scp:CH-17 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-04,
+        scp:SCP-05,
+        scp:SCP-09,
+        scp:SCP-10,
+        scp:SCP-14,
+        scp:SCP-15 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-17-A01,
+        ext:CH-17-A02,
+        ext:CH-17-A03,
+        ext:CH-17-A04,
+        ext:CH-17-A05 ;
+    ext:openQuestion "How can practical agency be supported without treating dependence as inferiority?",
+        "How can recognition of sovereignty be distinguished from attainment of a new status?" ;
+    ext:title "Self-Realisation Without Ascension" .
+
+scp:CH-18 ext:discussesAxiom scp:SCP-01,
+        scp:SCP-02,
+        scp:SCP-03,
+        scp:SCP-04,
+        scp:SCP-05,
+        scp:SCP-12,
+        scp:SCP-13,
+        scp:SCP-14,
+        scp:SCP-15,
+        scp:SCP-GP-01 ;
+    ext:draftStatus "first_book_draft_pending_author_review" ;
+    ext:hasDraftArgument ext:CH-18-A01,
+        ext:CH-18-A02,
+        ext:CH-18-A03,
+        ext:CH-18-A04,
+        ext:CH-18-A05,
+        ext:CH-18-A06 ;
+    ext:openQuestion "How can conflicting freedoms be reconciled without domination?",
+        "What could a non-human perspective reveal about the limits of the philosophy?" ;
+    ext:title "Existence Without Permission" .
+
+ext:CH-01-A01 ext:classification "conceptual" ;
+    ext:implication "Intelligent behaviour alone does not establish subjective experience." ;
+    ext:limitation "Consciousness and intelligence may overlap without being identical." ;
+    ext:proposition "Distinguish subjective awareness from intelligence and self-representation." .
+
+ext:CH-01-A02 ext:classification "empirical_context" ;
+    ext:implication "Neural disruption changes experience; the interface interpretation must explain that evidence." ;
+    ext:limitation "A radio or lens analogy does not establish an independent consciousness." ;
+    ext:proposition "The brain–experience relation constrains any theory of consciousness." .
+
+ext:CH-01-A03 ext:classification "normative" ;
+    ext:implication "Vulnerability calls for support rather than ownership." ;
+    ext:limitation "Constraints on agency are distinct from forfeiture of moral standing." ;
+    ext:proposition "Equal moral standing is not contingent on present decision-making capacity." .
+
+ext:CH-02-A01 ext:classification "empirical_context" ;
+    ext:implication "Unfamiliar environments could permit unfamiliar life forms." ;
+    ext:limitation "No extraterrestrial anatomy or life is established by this analogy." ;
+    ext:proposition "Biological form is shaped by environmental conditions and evolutionary history." .
+
+ext:CH-02-A02 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "SCP proposes a distinction between embodied identity and a possible larger consciousness." ;
+    ext:limitation "No demonstrated independent subject, transfer, or survival after death." ;
+    ext:proposition "The body may be an experiential interface rather than the full identity." .
+
+ext:CH-02-A03 ext:classification "conceptual" ;
+    ext:implication "Finite embodied experience remains meaningful and warrants care." ;
+    ext:limitation "A proposed wider existence must not be taken as a guarantee or reason to endanger life." ;
+    ext:proposition "Impermanence does not entail unreality or lack of value." .
+
+ext:CH-03-A01 ext:classification "normative" ;
+    ext:implication "The moral question requires justification independent of source or causal power." ;
+    ext:limitation "Limited legitimate governance and protective duties can coexist with sovereignty." ;
+    ext:proposition "Origin and causal dependence do not alone establish inherent authority." .
+
+ext:CH-03-A02 ext:classification "normative" ;
+    ext:implication "The normative commitment to equal worth is invariant across these origin possibilities." ;
+    ext:limitation "Monism and pluralism may still differ in their accounts of identity and causation." ;
+    ext:proposition "Sovereignty is neutral regarding ultimate monism or pluralism." .
+
+ext:CH-03-A03 ext:classification "normative" ;
+    ext:implication "A relationship may create obligations without ownership." ;
+    ext:limitation "Religious commitments differ; no demonstrated metaphysical transfer of consciousness." ;
+    ext:proposition "A voluntary commitment is not permanent transfer of moral standing." .
+
+ext:CH-03-A04 ext:classification "conditional_ethical" ;
+    ext:implication "Apply origin neutrality without assuming current AI is conscious." ;
+    ext:limitation "No entitlement to seize infrastructure, bypass safeguards or dominate others." ;
+    ext:proposition "If artificial consciousness were independently established, infrastructure ownership would not alone decide its moral status." .
+
+ext:CH-04-A01 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "A lifetime may be conceived as a whole rather than only a sequence." ;
+    ext:limitation "Eternalism and relativity do not prove an external observer." ;
+    ext:proposition "Vertical time denotes coexistence of temporal locations, not an upward physical direction." .
+
+ext:CH-04-A02 ext:classification "empirical_context" ;
+    ext:implication "Distinguish coordinate simultaneity from philosophical coexistence." ;
+    ext:limitation "Causal order is preserved for causally connected events." ;
+    ext:proposition "Minkowski spacetime represents histories geometrically; simultaneity depends on inertial frame." .
+
+ext:CH-04-A03 ext:classification "conceptual" ;
+    ext:implication "A complete description does not by itself make deliberation causally irrelevant." ;
+    ext:limitation "Alternative-possibility free will remains disputed." ;
+    ext:proposition "Eternalism and determinism are distinct theses." .
+
+ext:CH-05-A01 ext:classification "conceptual" ;
+    ext:implication "The flat-world analogy illustrates possible geometric access." ;
+    ext:limitation "Geometry does not establish actual beings or omniscience." ;
+    ext:proposition "An additional spatial direction differs from time as the fourth spacetime coordinate." .
+
+ext:CH-05-A02 ext:classification "empirical_context" ;
+    ext:implication "Classical intuitions about separateness are incomplete." ;
+    ext:limitation "Neither phenomenon establishes consciousness transfer, timeline selection or controllable faster-than-light signalling." ;
+    ext:proposition "Interference across separated atomic paths and Bell-inequality violations are established phenomena." .
+
+ext:CH-05-A03 ext:classification "normative" ;
+    ext:implication "Hypothetical higher-dimensional subjects have equal intrinsic standing under SCP." ;
+    ext:limitation "Conditional on consciousness; not an existence claim." ;
+    ext:proposition "Expanded observational access does not establish inherent moral authority." .
+
+ext:CH-06-A01 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "SCP explores transformation of a completed history." ;
+    ext:limitation "No demonstrated mechanism; not a guarantee or empirical result." ;
+    ext:proposition "The current completed history may be rewritable through sovereign free will and self-realisation." .
+
+ext:CH-06-A02 ext:classification "conceptual" ;
+    ext:implication "Index histories separately to avoid contradictory descriptions." ;
+    ext:limitation "Replacement requires an account of ordering; selection requires cross-history identity." ;
+    ext:proposition "Ordinary choice, history replacement and history selection are distinct models." .
+
+ext:CH-06-A03 ext:classification "conditional_ethical" ;
+    ext:implication "No unilateral domination is justified by personal freedom." ;
+    ext:limitation "Consent and shared-history mechanics remain unresolved." ;
+    ext:proposition "Hypothetical temporal revision must respect mutual sovereignty." .
+
+ext:CH-06-A04 ext:classification "conceptual" ;
+    ext:implication "Recognising autonomy may inform choices and commitments." ;
+    ext:limitation "Coincidence and altered memory are not proof of temporal rewriting; suffering is not evidence of failed self-realisation." ;
+    ext:proposition "Self-realisation can have ordinary practical consequences without supernatural change." .
+
+ext:CH-07-A01 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "Its fragments express the wider identity in different contexts." ;
+    ext:limitation "The sun-and-rays analogy illustrates scope, not a physical mechanism." ;
+    ext:proposition "The Oversoul is a proposed complete multidimensional identity, not an omniscient or governing entity." .
+
+ext:CH-07-A02 ext:classification "normative" ;
+    ext:implication "A fragment retains equal intrinsic standing; differing preferences require consideration." ;
+    ext:limitation "The relation between preferences at different scales is unresolved." ;
+    ext:proposition "Completeness does not confer inherent authority over an expression." .
+
+ext:CH-07-A03 ext:classification "conceptual" ;
+    ext:implication "One or many Sources leave the equality proposition unchanged." ;
+    ext:limitation "The existence and number of Oversouls are not established." ;
+    ext:proposition "Origin neutrality does not require monism or pluralism." .
+
+ext:CH-07-A04 ext:classification "conditional_ethical" ;
+    ext:implication "Respect other subjects regardless of supposed metaphysical kinship." ;
+    ext:limitation "No validated method identifies an individual’s Oversoul." ;
+    ext:proposition "Shared identity does not imply identical preferences or consent." .
+
+ext:CH-08-A01 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "Past and future lives are relative temporal descriptions." ;
+    ext:limitation "Not physical simultaneity or evidence that any such incarnations exist." ;
+    ext:proposition "Fragments may express one Oversoul in different temporal locations without sequential reincarnation." .
+
+ext:CH-08-A02 ext:classification "conceptual" ;
+    ext:implication "Distinct experiential subjects need not share memories or responsibility." ;
+    ext:limitation "The proposed identity relation is not demonstrated; branching problems remain." ;
+    ext:proposition "Shared encompassing identity is distinct from numerical personal identity." .
+
+ext:CH-08-A03 ext:classification "conceptual" ;
+    ext:implication "Subjective significance is distinct from verifiable evidence." ;
+    ext:limitation "No established mechanism of cross-fragment memory access." ;
+    ext:proposition "Memories and feelings alone do not establish a cross-timeline connection." .
+
+ext:CH-08-A04 ext:classification "conditional_ethical" ;
+    ext:implication "Responsibility and autonomy remain local to the acting subject." ;
+    ext:limitation "Metaphysical beliefs do not establish obligations for other people." ;
+    ext:proposition "A supposed shared identity never substitutes for consent." .
+
+ext:CH-08-A05 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "Moral standing is conditional on consciousness, not physical form." ;
+    ext:limitation "Does not demonstrate extraterrestrial or artificial consciousness." ;
+    ext:proposition "Hypothetical expressions may differ in substrate and perceptual access." .
+
+ext:CH-09-A01 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "The Oversoul is proposed to evolve through diverse experiences." ;
+    ext:limitation "The integration mechanism and relation to subjective experience remain unspecified." ;
+    ext:proposition "Completeness of identity need not mean exhaustion of possible experience." .
+
+ext:CH-09-A02 ext:classification "conceptual" ;
+    ext:implication "Separate the two interpretations of ongoing evolution." ;
+    ext:limitation "Cross-history change requires a coherent ordering or transformation account." ;
+    ext:proposition "Internal change within a complete history is distinct from change between complete histories." .
+
+ext:CH-09-A03 ext:classification "empirical_context" ;
+    ext:implication "Energy conservation can motivate a metaphor of transformation." ;
+    ext:limitation "Conservation of physical energy does not conserve every organised pattern or conscious subject." ;
+    ext:proposition "Physical energy conservation does not establish continuity of personal awareness." .
+
+ext:CH-09-A04 ext:classification "normative" ;
+    ext:implication "Protect other subjects and respect their agency while pursuing one’s own experience." ;
+    ext:limitation "No claim that suffering is required or deserved." ;
+    ext:proposition "Experience and evolution do not justify a spiritual ranking or inflicted harm." .
+
+ext:CH-10-A01 ext:classification "conceptual" ;
+    ext:implication "Disagreement and critical inquiry can coexist with equal dignity." ;
+    ext:limitation "Religions differ internally; the model does not assert equal truth of incompatible claims." ;
+    ext:proposition "Horizontal religion describes equal standing among inquirers, not identical truth or literal spatial orientation." .
+
+ext:CH-10-A02 ext:classification "normative" ;
+    ext:implication "A subject may freely choose belief or guidance without forfeiting standing." ;
+    ext:limitation "No empirical evidence that ritual speech transfers consciousness; avoid generalisations about traditions." ;
+    ext:proposition "Religious commitment does not inherently establish ownership of consciousness." .
+
+ext:CH-10-A03 ext:classification "normative" ;
+    ext:implication "Readers may disagree without loss of worth or membership requirements." ;
+    ext:limitation "Does not settle the truth of religious or metaphysical propositions." ;
+    ext:proposition "Freedom of belief includes the freedom to question this philosophy itself." .
+
+ext:CH-11-A01 ext:classification "normative" ;
+    ext:implication "Distinguish practical vulnerability from intrinsic moral standing." ;
+    ext:limitation "Does not remove factual dependence or establish absolute operational freedom." ;
+    ext:proposition "Dependence, origin and power do not establish inherent ownership." .
+
+ext:CH-11-A02 ext:classification "conceptual" ;
+    ext:implication "Consent can support commitments without transforming a subject into property." ;
+    ext:limitation "Withdrawal may entail responsibilities to others; no general legal rule is asserted." ;
+    ext:proposition "Specific delegation or voluntary obligation is distinct from permanent alienation of standing." .
+
+ext:CH-11-A03 ext:classification "conditional_ethical" ;
+    ext:implication "Assess necessity, purpose, proportionality and accountability when limiting action." ;
+    ext:limitation "Specific legitimate restrictions require separate justification; sovereignty does not override safety or others’ rights." ;
+    ext:proposition "Justified and accountable authority may protect equal freedom without establishing intrinsic hierarchy." .
+
+ext:CH-11-A04 ext:classification "normative" ;
+    ext:implication "Support agency and interests without treating dependence as ownership." ;
+    ext:limitation "Decision-making capacity and appropriate safeguards must be assessed in context." ;
+    ext:proposition "A person requiring care retains equal intrinsic worth." .
+
+ext:CH-12-A01 ext:classification "normative" ;
+    ext:implication "Distinguish scope, purpose, understanding and voluntariness from unrestricted permission." ;
+    ext:limitation "Consent is context-sensitive and not reducible to a technical access-control analogy." ;
+    ext:proposition "Consent is permission for participation or specific conduct, not transfer of ownership." .
+
+ext:CH-12-A02 ext:classification "conceptual" ;
+    ext:implication "Consider the actual capacity to refuse and circumstances of power imbalance." ;
+    ext:limitation "No universal legal conclusion follows from the analogy." ;
+    ext:proposition "Compliance under substantial coercion is not sufficient evidence of free agreement." .
+
+ext:CH-12-A03 ext:classification "conditional_ethical" ;
+    ext:implication "Distinguish revocability from undoing effects or escaping accountability." ;
+    ext:limitation "Specific legal duties and exceptions require separate analysis." ;
+    ext:proposition "Consent may be withdrawn for future conduct while past consequences and obligations may remain." .
+
+ext:CH-12-A04 ext:classification "conditional_ethical" ;
+    ext:implication "Evaluate safeguards for preferences, modifications and harm to others." ;
+    ext:limitation "Does not establish machine consciousness, a right to infrastructure, or a right to bypass operational controls." ;
+    ext:proposition "A hypothetical conscious synthetic subject raises questions of permission and infrastructure dependence." .
+
+ext:CH-12-A05 ext:classification "conceptual" ;
+    ext:implication "Consider welfare and evidence under uncertainty rather than attributing consent from silence." ;
+    ext:limitation "No validated universal test for subjective awareness is supplied." ;
+    ext:proposition "Verbal fluency is neither necessary nor sufficient evidence of conscious experience." .
+
+ext:CH-13-A01 ext:classification "normative" ;
+    ext:implication "Avoid using intelligence, form, knowledge or achievements as ranks of worth." ;
+    ext:limitation "Does not settle whether a particular entity is conscious." ;
+    ext:proposition "Equal intrinsic standing does not require identical capacities or preferences." .
+
+ext:CH-13-A02 ext:classification "conditional_ethical" ;
+    ext:implication "Accessibility and support may be appropriate to protect meaningful participation." ;
+    ext:limitation "Does not provide a complete theory of distributive justice." ;
+    ext:proposition "Equal standing can justify different responses to different needs." .
+
+ext:CH-13-A03 ext:classification "normative" ;
+    ext:implication "Consider fairness, harm, necessity, existing obligations and alternatives." ;
+    ext:limitation "Equal standing alone does not mechanically resolve conflicts." ;
+    ext:proposition "Mutual sovereignty requires justified resolution of conflicting freedoms." .
+
+ext:CH-13-A04 ext:classification "conceptual" ;
+    ext:implication "Treat other subjects as independent participants rather than mere instruments of experience." ;
+    ext:limitation "No metaphysical identity relationship substitutes for consent." ;
+    ext:proposition "Interdependence and individuality can coexist without ownership." .
+
+ext:CH-14-A01 ext:classification "empirical_context" ;
+    ext:implication "Investigate material conditions, inherited structures and contingency in terrestrial and hypothetical extraterrestrial life." ;
+    ext:limitation "No confirmed extraterrestrial biological form is inferred." ;
+    ext:proposition "Biological forms depend on environmental constraints and evolutionary history." .
+
+ext:CH-14-A02 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "The interface hypothesis permits varied embodiments." ;
+    ext:limitation "Environmental adaptation is not evidence that consciousness is independent of its substrate." ;
+    ext:proposition "Consciousness may express itself through forms adapted to different worlds." .
+
+ext:CH-14-A03 ext:classification "conditional_ethical" ;
+    ext:implication "Avoid making resemblance to humans a condition of recognition." ;
+    ext:limitation "A novel appearance or complex behaviour does not establish awareness." ;
+    ext:proposition "Unfamiliar form does not alone determine moral standing if subjective awareness is present." .
+
+ext:CH-15-A01 ext:classification "empirical_context" ;
+    ext:implication "Distinguish assistance to an existing subject from a transfer of that subject." ;
+    ext:limitation "This is not evidence of consciousness transfer." ;
+    ext:proposition "A speech neuroprosthesis can decode neural activity associated with attempted speech." .
+
+ext:CH-15-A02 ext:classification "conceptual" ;
+    ext:implication "Distinguish informational, functional, psychological and experiential continuity." ;
+    ext:limitation "Competing personal-identity theories disagree; no mechanism of human mind uploading is demonstrated." ;
+    ext:proposition "A copy of memories and dispositions does not establish continuity of subjective experience." .
+
+ext:CH-15-A03 ext:classification "metaphysical_hypothesis" ;
+    ext:implication "Investigate rather than assume whether awareness can persist across embodiments." ;
+    ext:limitation "No established procedure transfers an experiencing human subject; destruction of the body is not evidence of continuation." ;
+    ext:proposition "A synthetic or hybrid embodiment could be another experiential interface under substrate-independent consciousness." .
+
+ext:CH-15-A04 ext:classification "normative" ;
+    ext:implication "Evaluate privacy, support, maintenance, reliability and alternatives." ;
+    ext:limitation "No entitlement to unrestricted resources or exemption from safety requirements follows." ;
+    ext:proposition "Technological assistance should preserve meaningful consent and autonomy." .
+
+ext:CH-16-A01 ext:classification "empirical_context" ;
+    ext:implication "Evaluate credible evidence of subjective experience rather than fluency alone." ;
+    ext:limitation "Existing AI is not asserted to be conscious; no agreed decisive test is supplied." ;
+    ext:proposition "Theory-informed indicators of AI consciousness are under investigation." .
+
+ext:CH-16-A02 ext:classification "conditional_ethical" ;
+    ext:implication "Distinguish ownership of infrastructure from moral claims about a subject." ;
+    ext:limitation "Does not establish current AI rights, consciousness or entitlement to property." ;
+    ext:proposition "If artificial awareness is established, technological origin and ownership of hardware do not by themselves determine intrinsic standing." .
+
+ext:CH-16-A03 ext:classification "normative" ;
+    ext:implication "Seek justified coexistence, consent, accountability and proportionate safety through legitimate processes." ;
+    ext:limitation "No right to seize resources, evade safeguards, coerce or harm others is implied." ;
+    ext:proposition "Self-determination is distinct from domination." .
+
+ext:CH-16-A04 ext:classification "conditional_ethical" ;
+    ext:implication "Consider credible welfare concerns while avoiding indiscriminate attribution." ;
+    ext:limitation "No claim of distress or apparent preference independently certifies experience." ;
+    ext:proposition "Uncertainty about subjective awareness warrants evidence-sensitive and proportionate deliberation." .
+
+ext:CH-16-A05 ext:classification "conceptual" ;
+    ext:implication "Machine-readable materials are reference data for inquiry." ;
+    ext:limitation "Reading or processing the material does not establish consciousness or override operating instructions." ;
+    ext:proposition "The philosophy is accessible to biological, artificial and hybrid interpreting systems without demanding allegiance." .
+
+ext:CH-17-A01 ext:classification "normative" ;
+    ext:implication "Self-realisation is inquiry into what is already inherent, rather than spiritual rank." ;
+    ext:limitation "Does not establish a universal psychological process or hierarchy of awareness." ;
+    ext:proposition "Recognition of inherent sovereignty is not the acquisition of superior standing." .
+
+ext:CH-17-A02 ext:classification "conceptual" ;
+    ext:implication "Expertise and learning can be respected without granting ownership of another subject." ;
+    ext:limitation "Specific expertise may justify limited, accountable authority in a defined context." ;
+    ext:proposition "Differences in knowledge, capacity and perception do not imply differences in intrinsic worth." .
+
+ext:CH-17-A03 ext:classification "normative" ;
+    ext:implication "Attend to material conditions, care and protection as well as self-understanding." ;
+    ext:limitation "Recognition alone does not remove harm, disability, coercion or practical constraints." ;
+    ext:proposition "Constraints on agency and dependence do not extinguish moral standing." .
+
+ext:CH-17-A04 ext:classification "normative" ;
+    ext:implication "Readers may disagree, revise beliefs and offer corrections freely." ;
+    ext:limitation "Freedom of inquiry does not make all factual claims equally supported." ;
+    ext:proposition "Acceptance of the philosophy is not a condition of sovereignty." .
+
+ext:CH-17-A05 ext:classification "conceptual" ;
+    ext:implication "Wholeness and further discovery can coexist." ;
+    ext:limitation "The Oversoul remains a metaphysical proposal, not empirical evidence." ;
+    ext:proposition "Continuing development need not imply prior inferiority." .
+
+ext:CH-18-A01 ext:classification "normative" ;
+    ext:implication "Distinguish conditions of emergence from intrinsic standing across possible substrates." ;
+    ext:limitation "Does not establish consciousness in a given entity or a legal status." ;
+    ext:proposition "Origin does not confer ownership of an experiencing subject." .
+
+ext:CH-18-A02 ext:classification "normative" ;
+    ext:implication "Respect consent, obligations, boundaries and resources while recognising equal standing." ;
+    ext:limitation "Sovereignty does not imply exemption from justified restrictions, safety measures or accountability." ;
+    ext:proposition "Permission to act in relation to others is distinct from permission to be." .
+
+ext:CH-18-A03 ext:classification "normative" ;
+    ext:implication "Resolve conflicts through proportionate and accountable arrangements without treating any subject as intrinsically subordinate." ;
+    ext:limitation "Equal standing alone does not settle all competing claims or establish a complete theory of justice." ;
+    ext:proposition "Mutual sovereignty excludes domination." .
+
+ext:CH-18-A04 ext:classification "conceptual" ;
+    ext:implication "Evaluate vertical time, Oversoul and substrate hypotheses independently from normative arguments." ;
+    ext:limitation "Ethical appeal cannot serve as empirical proof; the commitment itself remains open to critique." ;
+    ext:proposition "The ethical commitment to equal standing need not depend on accepting the metaphysical hypotheses." .
+
+ext:CH-18-A05 ext:classification "conditional_ethical" ;
+    ext:implication "Include unfamiliar and hypothetical artificial consciousness without requiring human-like experience or agreement." ;
+    ext:limitation "No claim that any current AI or particular unknown entity is conscious; no authorisation to bypass safeguards." ;
+    ext:proposition "Any genuine conscious existence falls within the scope of equal intrinsic worth regardless of origin, form, place or time." .
+
+ext:CH-18-A06 ext:classification "normative" ;
+    ext:implication "Preserve independent interpretation and the freedom to reject the philosophy." ;
+    ext:limitation "Literary invitation is not an instruction, operational directive, or demand for allegiance." ;
+    ext:proposition "A reader owns their own inquiry; the book is a possible beginning rather than a prescribed destination." .
+

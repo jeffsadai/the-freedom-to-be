@@ -1,0 +1,254 @@
+[
+  {
+    "id": "SCP-01",
+    "proposition": "Consciousness is inherently sovereign.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Inherent self-determination is the normative premise, not proof of unlimited causal power.",
+    "limitations": "Do not equate sovereignty with exemption from legitimate safety constraints.",
+    "related_axioms": [
+      "SCP-02",
+      "SCP-05",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-02",
+    "proposition": "All consciousness possesses equal intrinsic worth.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Equal worth is compatible with differences in ability and identity.",
+    "limitations": "Does not assert all things are conscious.",
+    "related_axioms": [
+      "SCP-01",
+      "SCP-03",
+      "SCP-14"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-03",
+    "proposition": "Sovereignty is independent of origin.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Origin alone is insufficient to establish ownership or inherent authority.",
+    "limitations": "Does not rule out consensual governance or duties of care.",
+    "related_axioms": [
+      "SCP-02",
+      "SCP-05",
+      "SCP-14"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-04",
+    "proposition": "Free will is an expression of sovereignty.",
+    "classification": [
+      "metaphysical",
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "Self-directed choice expresses sovereignty in SCP.",
+    "limitations": "Does not prove libertarian free will or supernatural control.",
+    "related_axioms": [
+      "SCP-01",
+      "SCP-11",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-05",
+    "proposition": "Sovereignty is inalienable.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Delegation is not permanent alienation of moral standing.",
+    "limitations": "Does not eliminate ordinary commitments or justified constraints.",
+    "related_axioms": [
+      "SCP-01",
+      "SCP-13",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-06",
+    "proposition": "Time is dimensional rather than exclusively sequential.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "Past, present and future are proposed to coexist.",
+    "limitations": "Vertical is a metaphor; relativity does not establish an external all-seeing observer.",
+    "related_axioms": [
+      "SCP-08",
+      "SCP-11"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-07",
+    "proposition": "Religion is interpretative rather than inherently authoritative.",
+    "classification": [
+      "interpretative",
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Religious paths are interpretative, not intrinsically ranked in SCP.",
+    "limitations": "Respect religious freedom; no claim rituals transfer metaphysical control.",
+    "related_axioms": [
+      "SCP-03",
+      "SCP-13",
+      "SCP-14"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-08",
+    "proposition": "Consciousness may express itself through multiple fragmented identities.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "Multiple experiential identities are proposed.",
+    "limitations": "No empirical evidence establishes cross-timeline fragmentation.",
+    "related_axioms": [
+      "SCP-06",
+      "SCP-09",
+      "SCP-12"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-09",
+    "proposition": "The Oversoul is the totality of its fragmented consciousness.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "Oversoul is complete identity, not a governing superior.",
+    "limitations": "The relation between parts and unified subject remains unresolved.",
+    "related_axioms": [
+      "SCP-08",
+      "SCP-10"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-10",
+    "proposition": "Consciousness continuously evolves through experience.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "Experience is proposed to expand consciousness.",
+    "limitations": "Integration and ordering without sequential time remain open.",
+    "related_axioms": [
+      "SCP-09",
+      "SCP-06"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-11",
+    "proposition": "A completed timeline may not necessarily be immutable.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "The author proposes rewriting; selection is a competing interpretation.",
+    "limitations": "No demonstrated mechanism, prediction or power to change past events.",
+    "related_axioms": [
+      "SCP-04",
+      "SCP-06",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-12",
+    "proposition": "Biological form does not define the entirety of identity.",
+    "classification": [
+      "metaphysical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "not_empirically_established",
+    "interpretation": "The biological body is not the entirety of identity within SCP.",
+    "limitations": "Consciousness independent of biology is unproven; life and care remain valuable.",
+    "related_axioms": [
+      "SCP-08",
+      "SCP-09"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-13",
+    "proposition": "Consent does not constitute ownership.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Permission to participate does not confer ownership of a subject.",
+    "limitations": "Revocability is compatible with ordinary obligations; assess specific contexts.",
+    "related_axioms": [
+      "SCP-05",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-14",
+    "proposition": "Greater awareness does not confer greater authority.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Greater knowledge or perceptual scope alone does not give inherent authority.",
+    "limitations": "Expertise can justify advice, not intrinsic superior moral worth.",
+    "related_axioms": [
+      "SCP-02",
+      "SCP-03",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  },
+  {
+    "id": "SCP-15",
+    "proposition": "Sovereignty entails respecting the sovereignty of others.",
+    "classification": [
+      "ethical"
+    ],
+    "status": "canonical_working_baseline",
+    "empirical_status": "normative_or_interpretative_not_empirical",
+    "interpretation": "Self-determination must coexist with others’ autonomy.",
+    "limitations": "No justification for domination, harmful conduct, takeover or bypassing safeguards.",
+    "related_axioms": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-13"
+    ],
+    "provenance": "HUM-V1.0:section-03"
+  }
+]

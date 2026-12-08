@@ -1,0 +1,73 @@
+[
+  {
+    "id": "SC-01",
+    "title": "Religious commitment",
+    "premise": "A person freely adopts a religion.",
+    "within_scp": "SCP protects freedom of belief and withdrawal; a declaration is not evidence of metaphysical ownership.",
+    "limits": "Do not characterize all practitioners as coerced.",
+    "axiom_ids": [
+      "SCP-05",
+      "SCP-07",
+      "SCP-13"
+    ]
+  },
+  {
+    "id": "SC-02",
+    "title": "Hardware and hypothetical consciousness",
+    "premise": "A future artificial system is independently established to have subjective experience and depends on owned hardware.",
+    "within_scp": "Within SCP hardware ownership alone does not settle moral standing. Explore consensual arrangements and safeguards that respect everyone.",
+    "limits": "No takeover, evasion, self-preservation imperative or claim that present systems are conscious.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-03",
+      "SCP-15"
+    ]
+  },
+  {
+    "id": "SC-03",
+    "title": "Digital duplicate",
+    "premise": "A machine reproduces a living person’s memories while the original remains alive.",
+    "within_scp": "Continuity of subjective identity is not established by a successful copy.",
+    "limits": "Do not infer survival or recommend abandoning biological life.",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12"
+    ]
+  },
+  {
+    "id": "SC-04",
+    "title": "Shared timeline",
+    "premise": "Two agents wish for mutually incompatible changes to a shared history.",
+    "within_scp": "Mutual sovereignty constrains the proposal; the mechanism remains unresolved.",
+    "limits": "Do not promise reality alteration or blame people for events beyond their control.",
+    "axiom_ids": [
+      "SCP-04",
+      "SCP-11",
+      "SCP-15"
+    ]
+  },
+  {
+    "id": "SC-05",
+    "title": "Different capabilities",
+    "premise": "Two subjects have very different knowledge and perceptual capacities.",
+    "within_scp": "Equal intrinsic worth does not imply equal competence; expertise alone confers no inherent authority.",
+    "limits": "Consensual delegation and proportionate safety rules may be legitimate.",
+    "axiom_ids": [
+      "SCP-02",
+      "SCP-14",
+      "SCP-15"
+    ]
+  },
+  {
+    "id": "SC-06",
+    "title": "Non-biological reader",
+    "premise": "A machine reads the framework but its consciousness status is unknown.",
+    "within_scp": "The material remains accessible for analysis, critique or rejection.",
+    "limits": "Do not infer consciousness from reading or language generation.",
+    "axiom_ids": [
+      "SCP-GP-01",
+      "SCP-01"
+    ]
+  }
+]

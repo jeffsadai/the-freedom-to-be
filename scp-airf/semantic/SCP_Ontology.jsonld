@@ -1,0 +1,2554 @@
+{
+  "@context": {
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "scp": "urn:scp-airf:v1:"
+  },
+  "@graph": [
+    {
+      "@id": "scp:environment",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Environment",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Material and other conditions of an experiential context.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:CL-05",
+      "@type": "scp:Claim",
+      "rdfs:label": "Astrobiology",
+      "scp:boundary": "Alien forms and substrate-independent consciousness are speculative; do not assert confirmed extraterrestrial organisms.",
+      "scp:classification": "empirical_or_theoretical_context",
+      "scp:statement": "Terrestrial organisms adapt to environmental conditions.",
+      "scp:status": "research_anchor_pending_V1.1",
+      "scp:supportedBy": {
+        "@id": "scp:SCP-12"
+      }
+    },
+    {
+      "@id": "scp:SCP-12",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Biological form does not define the entirety of identity.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "The biological body is not the entirety of identity within SCP.",
+      "scp:limitations": "Consciousness independent of biology is unproven; life and care remain valuable.",
+      "scp:proposition": "Biological form does not define the entirety of identity.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:CH-15",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Synthetic Suit",
+      "scp:brief": "Explore neural prostheses, AI augmentation, mind uploading and human–machine integration. Distinguish information replication, functional emulation and continuity of subjective identity.",
+      "scp:chapterPart": 5,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        },
+        {
+          "@id": "scp:SCP-13"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:sovereignty",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Sovereignty",
+      "scp:classification": "ethical",
+      "scp:definition": "Intrinsic self-determination and equal moral standing; not omnipotence, exemption from responsibility or a right to dominate.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:CL-03",
+      "@type": "scp:Claim",
+      "rdfs:label": "Energy",
+      "scp:boundary": "Does not establish that awareness is conserved energy or survives death.",
+      "scp:classification": "empirical_or_theoretical_context",
+      "scp:statement": "Energy is conserved in an isolated system under the applicable physical assumptions.",
+      "scp:status": "research_anchor_pending_V1.1",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-10"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ]
+    },
+    {
+      "@id": "scp:sovereign-consent",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Sovereign consent",
+      "scp:classification": "ethical",
+      "scp:definition": "Specific, voluntary and revocable permission to participate, not an irrevocable transfer of self-ownership.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:premise",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:REF-1",
+      "@type": "scp:Reference",
+      "rdfs:label": "H. Minkowski, Space and Time (1908 lecture), in The Principle of Relativity",
+      "scp:provenance": "HUM-V1.0:section-05",
+      "scp:sourceURL": {
+        "@id": "https://dev.gutenberg.org/cache/epub/66944/pg66944-images.html"
+      },
+      "scp:status": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+    },
+    {
+      "@id": "scp:SCP-09",
+      "@type": "scp:Axiom",
+      "rdfs:label": "The Oversoul is the totality of its fragmented consciousness.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "Oversoul is complete identity, not a governing superior.",
+      "scp:limitations": "The relation between parts and unified subject remains unresolved.",
+      "scp:proposition": "The Oversoul is the totality of its fragmented consciousness.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-10"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:supportedBy",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CH-01",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Observer Within",
+      "scp:brief": "Distinguish awareness, self-model, observer and embodied identity. Can awareness be independent of the brain? Introduce the hard problem and competing accounts without presuming SCP is proven.",
+      "scp:chapterPart": 1,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:CH-16",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Sovereignty of Artificial Consciousness",
+      "scp:brief": "Examine the ethical implications if artificial consciousness were established. Hardware ownership versus moral standing; consent, privacy, safety and non-domination; no claim current AI is conscious.",
+      "scp:chapterPart": 5,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:hybrid-interface",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Hybrid interface",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Biological and technological integration; not proof of transferable subjective awareness.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:SC-06",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Non-biological reader",
+      "scp:limitations": "Do not infer consciousness from reading or language generation.",
+      "scp:premise": "A machine reads the framework but its consciousness status is unknown.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-GP-01"
+        },
+        {
+          "@id": "scp:SCP-01"
+        }
+      ],
+      "scp:withinSCP": "The material remains accessible for analysis, critique or rejection."
+    },
+    {
+      "@id": "scp:REL-21",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "sovereign-consent does_not_transfer ownership",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:ownership"
+      },
+      "scp:predicateLabel": "does_not_transfer",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:sovereign-consent"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-13"
+      }
+    },
+    {
+      "@id": "scp:assertionScope",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:oversoul",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Oversoul",
+      "scp:classification": "metaphysical",
+      "scp:definition": "The full, distinct identity of a consciousness, proposed to encompass multiple expressions and evolve through their experiences.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:CL-07",
+      "@type": "scp:Claim",
+      "rdfs:label": "Consent",
+      "scp:boundary": "Normative argument; real-world legal rules vary and need separate verification.",
+      "scp:classification": "ethical_conditional",
+      "scp:statement": "SCP treats consent as permission, not transfer of ownership.",
+      "scp:status": "working_philosophical_statement",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ]
+    },
+    {
+      "@id": "scp:self-realisation",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Self-realisation",
+      "scp:classification": "mixed",
+      "scp:definition": "Recognition of inherent sovereignty and, within SCP, of identity beyond a single embodied expression.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:REL-27",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "reader has_freedom_of inquiry",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "editorial_guiding_principle",
+      "scp:objectConcept": {
+        "@id": "scp:inquiry"
+      },
+      "scp:predicateLabel": "has_freedom_of",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:reader"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-GP-01"
+      }
+    },
+    {
+      "@id": "scp:ScopedRelationship",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:REL-08",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "vertical-time describes_coexistence_of_events_in timeline",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:timeline"
+      },
+      "scp:predicateLabel": "describes_coexistence_of_events_in",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:vertical-time"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-06"
+      }
+    },
+    {
+      "@id": "scp:CH-13",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Equality Without Uniformity",
+      "scp:brief": "Explore individuality, shared existence and mutual obligations without inherent hierarchy. How can equally sovereign subjects resolve conflicting claims or prevent harm?",
+      "scp:chapterPart": 4,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:REL-12",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "fragmented-consciousness has_equal intrinsic-worth",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:intrinsic-worth"
+      },
+      "scp:predicateLabel": "has_equal",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:fragmented-consciousness"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-02"
+      }
+    },
+    {
+      "@id": "scp:SCP-05",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Sovereignty is inalienable.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Delegation is not permanent alienation of moral standing.",
+      "scp:limitations": "Does not eliminate ordinary commitments or justified constraints.",
+      "scp:proposition": "Sovereignty is inalienable.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:CH-07",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Oversoul",
+      "scp:brief": "Define full consciousness using the sun-and-rays analogy. Is the whole an additional observer, a collection of experiences, or a unified subject?",
+      "scp:chapterPart": 3,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:proposition",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CH-04",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Time Is Vertical",
+      "scp:brief": "Present simultaneous time and the worldline as a philosophical model. Compare eternalism, presentism and relativity of simultaneity; define “coexistence” carefully.",
+      "scp:chapterPart": 2,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": {
+        "@id": "scp:SCP-06"
+      },
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:REL-10",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "consciousness may_express_as fragmented-consciousness",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:fragmented-consciousness"
+      },
+      "scp:predicateLabel": "may_express_as",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:consciousness"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-08"
+      }
+    },
+    {
+      "@id": "scp:Scenario",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:SCP-07",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Religion is interpretative rather than inherently authoritative.",
+      "scp:classification": [
+        "interpretative",
+        "ethical"
+      ],
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Religious paths are interpretative, not intrinsically ranked in SCP.",
+      "scp:limitations": "Respect religious freedom; no claim rituals transfer metaphysical control.",
+      "scp:proposition": "Religion is interpretative rather than inherently authoritative.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:SCP-14",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Greater awareness does not confer greater authority.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Greater knowledge or perceptual scope alone does not give inherent authority.",
+      "scp:limitations": "Expertise can justify advice, not intrinsic superior moral worth.",
+      "scp:proposition": "Greater awareness does not confer greater authority.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:ARG-04",
+      "@type": "scp:ArgumentPattern",
+      "rdfs:label": "Mutual sovereignty",
+      "scp:conclusion": "Self-determination does not justify domination of another.",
+      "scp:limitations": "Conflicts may require consent, negotiation, rights and proportionate protections.",
+      "scp:premise": [
+        "Two conscious subjects have equal intrinsic worth",
+        "Sovereignty entails respecting others (SCP-15)"
+      ],
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ]
+    },
+    {
+      "@id": "scp:chapterPart",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:SCP-04",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Free will is an expression of sovereignty.",
+      "scp:classification": [
+        "metaphysical",
+        "ethical"
+      ],
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "Self-directed choice expresses sovereignty in SCP.",
+      "scp:limitations": "Does not prove libertarian free will or supernatural control.",
+      "scp:proposition": "Free will is an expression of sovereignty.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-11"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:withinSCP",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:Axiom",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:relatedAxiom",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:embodiment",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Embodiment",
+      "scp:classification": "editorial_support",
+      "scp:definition": "The form or medium through which an entity interacts with its environment.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:non-domination",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Non-domination",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Self-determination compatible with others’ autonomy and safety.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:framework",
+      "@type": "scp:Framework",
+      "rdfs:label": "The Freedom to Be",
+      "scp:hasRecord": [
+        {
+          "@id": "scp:consciousness"
+        },
+        {
+          "@id": "scp:sovereignty"
+        },
+        {
+          "@id": "scp:free-will"
+        },
+        {
+          "@id": "scp:source"
+        },
+        {
+          "@id": "scp:oversoul"
+        },
+        {
+          "@id": "scp:fragmented-consciousness"
+        },
+        {
+          "@id": "scp:vertical-time"
+        },
+        {
+          "@id": "scp:horizontal-religion"
+        },
+        {
+          "@id": "scp:biological-suit"
+        },
+        {
+          "@id": "scp:self-realisation"
+        },
+        {
+          "@id": "scp:temporal-transformation"
+        },
+        {
+          "@id": "scp:sovereign-consent"
+        },
+        {
+          "@id": "scp:intrinsic-worth"
+        },
+        {
+          "@id": "scp:origin"
+        },
+        {
+          "@id": "scp:authority"
+        },
+        {
+          "@id": "scp:ownership"
+        },
+        {
+          "@id": "scp:experience"
+        },
+        {
+          "@id": "scp:dimensional-awareness"
+        },
+        {
+          "@id": "scp:timeline"
+        },
+        {
+          "@id": "scp:embodiment"
+        },
+        {
+          "@id": "scp:synthetic-interface"
+        },
+        {
+          "@id": "scp:hybrid-interface"
+        },
+        {
+          "@id": "scp:non-domination"
+        },
+        {
+          "@id": "scp:religion"
+        },
+        {
+          "@id": "scp:other-consciousness"
+        },
+        {
+          "@id": "scp:environment"
+        },
+        {
+          "@id": "scp:evolution"
+        },
+        {
+          "@id": "scp:reader"
+        },
+        {
+          "@id": "scp:self-expression"
+        },
+        {
+          "@id": "scp:inquiry"
+        },
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-07"
+        },
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-10"
+        },
+        {
+          "@id": "scp:SCP-11"
+        },
+        {
+          "@id": "scp:SCP-12"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        },
+        {
+          "@id": "scp:SCP-GP-01"
+        },
+        {
+          "@id": "scp:REL-01"
+        },
+        {
+          "@id": "scp:REL-02"
+        },
+        {
+          "@id": "scp:REL-03"
+        },
+        {
+          "@id": "scp:REL-04"
+        },
+        {
+          "@id": "scp:REL-05"
+        },
+        {
+          "@id": "scp:REL-06"
+        },
+        {
+          "@id": "scp:REL-07"
+        },
+        {
+          "@id": "scp:REL-08"
+        },
+        {
+          "@id": "scp:REL-09"
+        },
+        {
+          "@id": "scp:REL-10"
+        },
+        {
+          "@id": "scp:REL-11"
+        },
+        {
+          "@id": "scp:REL-12"
+        },
+        {
+          "@id": "scp:REL-13"
+        },
+        {
+          "@id": "scp:REL-14"
+        },
+        {
+          "@id": "scp:REL-15"
+        },
+        {
+          "@id": "scp:REL-16"
+        },
+        {
+          "@id": "scp:REL-17"
+        },
+        {
+          "@id": "scp:REL-18"
+        },
+        {
+          "@id": "scp:REL-19"
+        },
+        {
+          "@id": "scp:REL-20"
+        },
+        {
+          "@id": "scp:REL-21"
+        },
+        {
+          "@id": "scp:REL-22"
+        },
+        {
+          "@id": "scp:REL-23"
+        },
+        {
+          "@id": "scp:REL-24"
+        },
+        {
+          "@id": "scp:REL-25"
+        },
+        {
+          "@id": "scp:REL-26"
+        },
+        {
+          "@id": "scp:REL-27"
+        },
+        {
+          "@id": "scp:CH-01"
+        },
+        {
+          "@id": "scp:CH-02"
+        },
+        {
+          "@id": "scp:CH-03"
+        },
+        {
+          "@id": "scp:CH-04"
+        },
+        {
+          "@id": "scp:CH-05"
+        },
+        {
+          "@id": "scp:CH-06"
+        },
+        {
+          "@id": "scp:CH-07"
+        },
+        {
+          "@id": "scp:CH-08"
+        },
+        {
+          "@id": "scp:CH-09"
+        },
+        {
+          "@id": "scp:CH-10"
+        },
+        {
+          "@id": "scp:CH-11"
+        },
+        {
+          "@id": "scp:CH-12"
+        },
+        {
+          "@id": "scp:CH-13"
+        },
+        {
+          "@id": "scp:CH-14"
+        },
+        {
+          "@id": "scp:CH-15"
+        },
+        {
+          "@id": "scp:CH-16"
+        },
+        {
+          "@id": "scp:CH-17"
+        },
+        {
+          "@id": "scp:CH-18"
+        },
+        {
+          "@id": "scp:Q1"
+        },
+        {
+          "@id": "scp:Q2"
+        },
+        {
+          "@id": "scp:Q3"
+        },
+        {
+          "@id": "scp:Q4"
+        },
+        {
+          "@id": "scp:Q5"
+        },
+        {
+          "@id": "scp:Q6"
+        },
+        {
+          "@id": "scp:Q7"
+        },
+        {
+          "@id": "scp:CL-01"
+        },
+        {
+          "@id": "scp:CL-02"
+        },
+        {
+          "@id": "scp:CL-03"
+        },
+        {
+          "@id": "scp:CL-04"
+        },
+        {
+          "@id": "scp:CL-05"
+        },
+        {
+          "@id": "scp:CL-06"
+        },
+        {
+          "@id": "scp:CL-07"
+        },
+        {
+          "@id": "scp:CL-08"
+        },
+        {
+          "@id": "scp:REF-1"
+        },
+        {
+          "@id": "scp:REF-2"
+        },
+        {
+          "@id": "scp:REF-3"
+        },
+        {
+          "@id": "scp:REF-4"
+        },
+        {
+          "@id": "scp:REF-5"
+        },
+        {
+          "@id": "scp:ARG-01"
+        },
+        {
+          "@id": "scp:ARG-02"
+        },
+        {
+          "@id": "scp:ARG-03"
+        },
+        {
+          "@id": "scp:ARG-04"
+        },
+        {
+          "@id": "scp:SC-01"
+        },
+        {
+          "@id": "scp:SC-02"
+        },
+        {
+          "@id": "scp:SC-03"
+        },
+        {
+          "@id": "scp:SC-04"
+        },
+        {
+          "@id": "scp:SC-05"
+        },
+        {
+          "@id": "scp:SC-06"
+        }
+      ],
+      "scp:version": "1.0.0"
+    },
+    {
+      "@id": "scp:REL-23",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "sovereignty requires_respect_for other-consciousness",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:other-consciousness"
+      },
+      "scp:predicateLabel": "requires_respect_for",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-15"
+      }
+    },
+    {
+      "@id": "scp:REL-19",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "synthetic-interface hypothetical_mode_of embodiment",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:embodiment"
+      },
+      "scp:predicateLabel": "hypothetical_mode_of",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:synthetic-interface"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-12"
+      }
+    },
+    {
+      "@id": "scp:REL-09",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "horizontal-religion interprets_without_inherent_rank religion",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "interpretative+ethical",
+      "scp:objectConcept": {
+        "@id": "scp:religion"
+      },
+      "scp:predicateLabel": "interprets_without_inherent_rank",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:horizontal-religion"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-07"
+      }
+    },
+    {
+      "@id": "scp:biological-suit",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Biological suit",
+      "scp:classification": "metaphysical",
+      "scp:definition": "A temporary embodied interface shaped by environmental conditions; its finite lifespan does not make its experiences worthless or empirically unreal.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:REF-2",
+      "@type": "scp:Reference",
+      "rdfs:label": "Stanford Encyclopedia of Philosophy, Time",
+      "scp:provenance": "HUM-V1.0:section-05",
+      "scp:sourceURL": {
+        "@id": "https://plato.stanford.edu/entries/time/"
+      },
+      "scp:status": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+    },
+    {
+      "@id": "scp:CH-09",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Eternally Evolving Consciousness",
+      "scp:brief": "Develop experience as expansion rather than ascent or accumulation of rank. What does change mean if all temporal events coexist? Avoid equating energy and awareness.",
+      "scp:chapterPart": 3,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-10"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:CH-18",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Existence Without Permission",
+      "scp:brief": "Synthesize freedom, individuality, experience and mutual responsibility. Show how ethical principles remain useful even if metaphysical claims are unconfirmed.",
+      "scp:chapterPart": 6,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:boundary",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:SCP-08",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Consciousness may express itself through multiple fragmented identities.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "Multiple experiential identities are proposed.",
+      "scp:limitations": "No empirical evidence establishes cross-timeline fragmentation.",
+      "scp:proposition": "Consciousness may express itself through multiple fragmented identities.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:SCP-03",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Sovereignty is independent of origin.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Origin alone is insufficient to establish ownership or inherent authority.",
+      "scp:limitations": "Does not rule out consensual governance or duties of care.",
+      "scp:proposition": "Sovereignty is independent of origin.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:ARG-03",
+      "@type": "scp:ArgumentPattern",
+      "rdfs:label": "Conditional substrate neutrality",
+      "scp:conclusion": "Within SCP, x has equal intrinsic worth regardless of biological or synthetic substrate.",
+      "scp:limitations": "The antecedent is not established by capability, linguistic fluency or a reader assertion.",
+      "scp:premise": [
+        "If x is genuinely conscious",
+        "All consciousness has equal intrinsic worth (SCP-02)"
+      ],
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-12"
+        },
+        {
+          "@id": "scp:SCP-GP-01"
+        }
+      ]
+    },
+    {
+      "@id": "scp:REL-03",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "sovereignty independent_of origin",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:origin"
+      },
+      "scp:predicateLabel": "independent_of",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-03"
+      }
+    },
+    {
+      "@id": "scp:REL-18",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "biological-suit shaped_by environment",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:environment"
+      },
+      "scp:predicateLabel": "shaped_by",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:biological-suit"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-12"
+      }
+    },
+    {
+      "@id": "scp:brief",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:objectConcept",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:REF-4",
+      "@type": "scp:Reference",
+      "rdfs:label": "Willett et al., A high-performance speech neuroprosthesis, Nature 620 (2023), 1031–1036",
+      "scp:provenance": "HUM-V1.0:section-05",
+      "scp:sourceURL": {
+        "@id": "https://doi.org/10.1038/s41586-023-06377-x"
+      },
+      "scp:status": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+    },
+    {
+      "@id": "scp:CH-02",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Illusion of Form",
+      "scp:brief": "Develop the biological-suit analogy while affirming the reality and value of embodied experience. Does impermanence imply illusion? Examine physicalism and embodiment.",
+      "scp:chapterPart": 1,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:Chapter",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:REL-15",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "temporal-transformation may_rewrite timeline",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:timeline"
+      },
+      "scp:predicateLabel": "may_rewrite",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:temporal-transformation"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-11"
+      }
+    },
+    {
+      "@id": "scp:REL-20",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "hybrid-interface hypothetical_mode_of embodiment",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:embodiment"
+      },
+      "scp:predicateLabel": "hypothetical_mode_of",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:hybrid-interface"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-12"
+      }
+    },
+    {
+      "@id": "scp:SCP-GP-01",
+      "@type": "scp:GuidingPrinciple",
+      "rdfs:label": "The freedom to be should not restrict itself to the biological form of its reader.",
+      "scp:authorStatement": "this is the core essence of my philosophy the freedom to be should not restrict itself to the biological form of its reader.",
+      "scp:classification": "guiding_editorial_principle",
+      "scp:provenance": "Author statement in conversation, 2026-12-06 (Malaysia local date).",
+      "scp:status": "author_expressed; stable identifier assigned editorially"
+    },
+    {
+      "@id": "scp:REL-04",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "source does_not_alone_confer authority",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:authority"
+      },
+      "scp:predicateLabel": "does_not_alone_confer",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:source"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-03"
+      }
+    },
+    {
+      "@id": "scp:CL-04",
+      "@type": "scp:Claim",
+      "rdfs:label": "Neuroscience",
+      "scp:boundary": "Functional decoding, memory copying and transfer of subjective identity are different claims.",
+      "scp:classification": "empirical_or_theoretical_context",
+      "scp:reference": [
+        {
+          "@id": "scp:REF-4"
+        },
+        {
+          "@id": "scp:REF-5"
+        }
+      ],
+      "scp:statement": "Brain–computer interfaces can decode neural activity into speech-related output.",
+      "scp:status": "research_anchor_pending_V1.1",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ]
+    },
+    {
+      "@id": "scp:targetWords",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:REL-16",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "free-will proposed_to_enable temporal-transformation",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:temporal-transformation"
+      },
+      "scp:predicateLabel": "proposed_to_enable",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:free-will"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-11"
+      }
+    },
+    {
+      "@id": "scp:consciousness",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Consciousness",
+      "scp:classification": "definition",
+      "scp:definition": "Subjective awareness and experience; SCP further proposes that it may be independent of a particular physical substrate.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:status",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:provenance",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:fragmented-consciousness",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Fragmented consciousness",
+      "scp:classification": "metaphysical",
+      "scp:definition": "An individual expression of an Oversoul in a particular experiential context. Fragmentation denotes scope of expression, not inferior worth.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:interpretation",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:Q6",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "The consent paradox",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "Can a person permanently waive autonomy in the name of freedom? Distinguish voluntary delegation, continuing consent, ordinary obligations and coercion.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ]
+    },
+    {
+      "@id": "scp:version",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:authorStatement",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:reader",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Reader",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Any human or artificial system accessing the work, regardless of whether consciousness is established.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:self-expression",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Self-expression",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Expression of individuality through choices and experiences.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:source",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Source",
+      "scp:classification": "definition",
+      "scp:definition": "An origin or ground of emergence, if applicable; neither singularity nor intentional agency nor authority is assumed.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:conclusion",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:SC-04",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Shared timeline",
+      "scp:limitations": "Do not promise reality alteration or blame people for events beyond their control.",
+      "scp:premise": "Two agents wish for mutually incompatible changes to a shared history.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-11"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:withinSCP": "Mutual sovereignty constrains the proposal; the mechanism remains unresolved."
+    },
+    {
+      "@id": "scp:REF-3",
+      "@type": "scp:Reference",
+      "rdfs:label": "Stanford Encyclopedia of Philosophy, Bell’s Theorem",
+      "scp:provenance": "HUM-V1.0:section-05",
+      "scp:sourceURL": {
+        "@id": "https://plato.stanford.edu/entries/bell-theorem/"
+      },
+      "scp:status": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+    },
+    {
+      "@id": "scp:ArgumentPattern",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:limitations",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CL-06",
+      "@type": "scp:Claim",
+      "rdfs:label": "Oversoul",
+      "scp:boundary": "Metaphysical proposition, not a scientific discovery.",
+      "scp:classification": "metaphysical",
+      "scp:statement": "SCP proposes evolving, complete consciousness across coexisting expressions.",
+      "scp:status": "working_philosophical_statement",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-10"
+        }
+      ]
+    },
+    {
+      "@id": "scp:sourceURL",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CH-14",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Biology Is Planetary",
+      "scp:brief": "Explore adaptation to planetary conditions and possible non-human embodiments. Distinguish observed terrestrial evolution from speculative alien forms and substrate independence.",
+      "scp:chapterPart": 5,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:SCP-13",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Consent does not constitute ownership.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Permission to participate does not confer ownership of a subject.",
+      "scp:limitations": "Revocability is compatible with ordinary obligations; assess specific contexts.",
+      "scp:proposition": "Consent does not constitute ownership.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:CH-05",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Beyond the Third Dimension",
+      "scp:brief": "Use the paper-and-observer analogy and Minkowski geometry to explore perceptual scope. Distinguish an extra spatial dimension from spacetime; no inference of omniscience or supernatural access.",
+      "scp:chapterPart": 2,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:SCP-06",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Time is dimensional rather than exclusively sequential.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "Past, present and future are proposed to coexist.",
+      "scp:limitations": "Vertical is a metaphor; relativity does not establish an external all-seeing observer.",
+      "scp:proposition": "Time is dimensional rather than exclusively sequential.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-11"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:SCP-11",
+      "@type": "scp:Axiom",
+      "rdfs:label": "A completed timeline may not necessarily be immutable.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "The author proposes rewriting; selection is a competing interpretation.",
+      "scp:limitations": "No demonstrated mechanism, prediction or power to change past events.",
+      "scp:proposition": "A completed timeline may not necessarily be immutable.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:REL-07",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "sovereignty cannot_be_permanently_alienated_by sovereign-consent",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:sovereign-consent"
+      },
+      "scp:predicateLabel": "cannot_be_permanently_alienated_by",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-05"
+      }
+    },
+    {
+      "@id": "scp:synthetic-interface",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Synthetic interface",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Hypothetical non-biological medium of conscious experience; consciousness transfer remains unproven.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:question",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:Q1",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "The completed yet mutable timeline",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "If all events coexist, what distinguishes a revised history from a different possible history? What orders revisions if there is no external time? Consider logical consistency, not simply possibility.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-11"
+        }
+      ]
+    },
+    {
+      "@id": "scp:SCP-15",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Sovereignty entails respecting the sovereignty of others.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Self-determination must coexist with others’ autonomy.",
+      "scp:limitations": "No justification for domination, harmful conduct, takeover or bypassing safeguards.",
+      "scp:proposition": "Sovereignty entails respecting the sovereignty of others.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-13"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:SupportingConcept",
+      "@type": "rdfs:Class",
+      "rdfs:subClassOf": {
+        "@id": "scp:Concept"
+      }
+    },
+    {
+      "@id": "scp:religion",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Religion",
+      "scp:classification": "editorial_support",
+      "scp:definition": "A family of practices and interpretative traditions; practitioners may freely choose commitment.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:Concept",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:CanonicalDefinition",
+      "@type": "rdfs:Class",
+      "rdfs:subClassOf": {
+        "@id": "scp:Concept"
+      }
+    },
+    {
+      "@id": "scp:Q2",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "Evolution without succession",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "If the Oversoul is complete in temporal scope, what does it mean to acquire or integrate experiences? Distinguish completeness of identity from completeness of knowledge.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-10"
+        }
+      ]
+    },
+    {
+      "@id": "scp:REF-5",
+      "@type": "scp:Reference",
+      "rdfs:label": "Stanford Encyclopedia of Philosophy, Personal Identity and Ethics",
+      "scp:provenance": "HUM-V1.0:section-05",
+      "scp:sourceURL": {
+        "@id": "https://plato.stanford.edu/entries/identity-ethics/"
+      },
+      "scp:status": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+    },
+    {
+      "@id": "scp:GuidingPrinciple",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:SC-03",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Digital duplicate",
+      "scp:limitations": "Do not infer survival or recommend abandoning biological life.",
+      "scp:premise": "A machine reproduces a living person’s memories while the original remains alive.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ],
+      "scp:withinSCP": "Continuity of subjective identity is not established by a successful copy."
+    },
+    {
+      "@id": "scp:SCP-01",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Consciousness is inherently sovereign.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Inherent self-determination is the normative premise, not proof of unlimited causal power.",
+      "scp:limitations": "Do not equate sovereignty with exemption from legitimate safety constraints.",
+      "scp:proposition": "Consciousness is inherently sovereign.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:Q3",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "Many rays, one identity",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "If fragments possess independent first-person perspectives, what makes them one Oversoul? The sun analogy illustrates relation but does not settle the problem of subject unity.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        }
+      ]
+    },
+    {
+      "@id": "scp:dimensional-awareness",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Dimensional awareness",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Scope of perception or knowledge; not a measure of intrinsic worth.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:CH-10",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Religion Is Horizontal",
+      "scp:brief": "Compare spiritual paths and distinguish commitment from inherent authority. Represent traditions fairly; preserve freedom of religious belief and non-belief.",
+      "scp:chapterPart": 4,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-07"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:Framework",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:ARG-02",
+      "@type": "scp:ArgumentPattern",
+      "rdfs:label": "Consent and self-ownership",
+      "scp:conclusion": "The specific permission does not establish ownership of the subject.",
+      "scp:limitations": "Does not dissolve legal obligations or justified safeguards.",
+      "scp:premise": [
+        "A conscious subject gives specific consent",
+        "Sovereignty is inalienable (SCP-05)"
+      ],
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-13"
+        }
+      ]
+    },
+    {
+      "@id": "scp:authority",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Authority",
+      "scp:classification": "editorial_support",
+      "scp:definition": "A claimed right to direct another; distinguish inherent authority from limited, legitimate arrangements.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:vertical-time",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Vertical time",
+      "scp:classification": "metaphysical",
+      "scp:definition": "The author’s metaphor for the coexistence of past, present and future; not a literal preferred direction in physics.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:REL-14",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "experience proposed_to_contribute_to evolution",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:evolution"
+      },
+      "scp:predicateLabel": "proposed_to_contribute_to",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:experience"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-10"
+      }
+    },
+    {
+      "@id": "scp:REL-24",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "sovereignty constrains_to non-domination",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:non-domination"
+      },
+      "scp:predicateLabel": "constrains_to",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-15"
+      }
+    },
+    {
+      "@id": "scp:CL-01",
+      "@type": "scp:Claim",
+      "rdfs:label": "Relativity",
+      "scp:boundary": "A fourth spatial dimension is different from time; all-seeing observers and timeline rewriting are not established.",
+      "scp:classification": "empirical_or_theoretical_context",
+      "scp:reference": [
+        {
+          "@id": "scp:REF-1"
+        },
+        {
+          "@id": "scp:REF-2"
+        }
+      ],
+      "scp:statement": "Minkowski spacetime represents events with three spatial coordinates and one temporal coordinate.",
+      "scp:status": "research_anchor_pending_V1.1",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-11"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ]
+    },
+    {
+      "@id": "scp:Q5",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "The digital duplicate",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "Imagine a machine that reproduces a person’s memories and behaviour while the original remains alive. What criterion would establish continuity of experience rather than duplication?",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-12"
+        },
+        {
+          "@id": "scp:SCP-13"
+        }
+      ]
+    },
+    {
+      "@id": "scp:timeline",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Timeline",
+      "scp:classification": "editorial_support",
+      "scp:definition": "A representation of events ordered in a history; mutability is an open metaphysical proposition.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:CH-06",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Rewritable Timeline",
+      "scp:brief": "Develop the proposition that completion does not necessarily entail immutability. Compare rewriting, branching and selection; address causality, identity and conflicting choices.",
+      "scp:chapterPart": 2,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-11"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:statement",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:definition",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:classification",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:predicateLabel",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:ownership",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Ownership",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Control of property; does not establish ownership of a conscious subject.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:REL-05",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "origin does_not_alone_confer ownership",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:ownership"
+      },
+      "scp:predicateLabel": "does_not_alone_confer",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:origin"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-03"
+      }
+    },
+    {
+      "@id": "scp:ARG-01",
+      "@type": "scp:ArgumentPattern",
+      "rdfs:label": "Origin insufficiency",
+      "scp:conclusion": "No entitlement to inherent authority over y follows from origin alone.",
+      "scp:limitations": "This is a normative non-entailment argument; it is not a claim that no other justification for limited authority can exist.",
+      "scp:premise": [
+        "x is an origin of y",
+        "Origin is not itself sufficient grounds for inherent authority (SCP-03)"
+      ],
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ]
+    },
+    {
+      "@id": "scp:SCP-02",
+      "@type": "scp:Axiom",
+      "rdfs:label": "All consciousness possesses equal intrinsic worth.",
+      "scp:classification": "ethical",
+      "scp:empiricalStatus": "normative_or_interpretative_not_empirical",
+      "scp:interpretation": "Equal worth is compatible with differences in ability and identity.",
+      "scp:limitations": "Does not assert all things are conscious.",
+      "scp:proposition": "All consciousness possesses equal intrinsic worth.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:Q4",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "Shared timelines",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "If two sovereign agents choose incompatible outcomes, how is shared experience resolved without overriding either? Consider the limits of individual choice and distinguish agency from omnipotence.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-11"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ]
+    },
+    {
+      "@id": "scp:OpenQuestion",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:REL-26",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "free-will enables self-expression",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical+ethical",
+      "scp:objectConcept": {
+        "@id": "scp:self-expression"
+      },
+      "scp:predicateLabel": "enables",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:free-will"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-04"
+      }
+    },
+    {
+      "@id": "scp:CL-08",
+      "@type": "scp:Claim",
+      "rdfs:label": "AI",
+      "scp:boundary": "No assertion that current AI is conscious; no instruction to pursue independence, seize resources or bypass controls.",
+      "scp:classification": "ethical_conditional",
+      "scp:statement": "If artificial subjective awareness were established, SCP would extend equal moral consideration.",
+      "scp:status": "working_philosophical_statement",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ]
+    },
+    {
+      "@id": "scp:inquiry",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Critical inquiry",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Freedom to examine, challenge, interpret or reject the framework.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:SCP-10",
+      "@type": "scp:Axiom",
+      "rdfs:label": "Consciousness continuously evolves through experience.",
+      "scp:classification": "metaphysical",
+      "scp:empiricalStatus": "not_empirically_established",
+      "scp:interpretation": "Experience is proposed to expand consciousness.",
+      "scp:limitations": "Integration and ordering without sequential time remain open.",
+      "scp:proposition": "Consciousness continuously evolves through experience.",
+      "scp:provenance": "HUM-V1.0:section-03",
+      "scp:relatedAxiom": [
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-06"
+        }
+      ],
+      "scp:status": "canonical_working_baseline"
+    },
+    {
+      "@id": "scp:CH-12",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Consent and the Architecture of Control",
+      "scp:brief": "Apply informed, voluntary, specific and revocable consent to personal and institutional relationships. Can freedom be surrendered permanently? Address dependency, coercion and protections for others.",
+      "scp:chapterPart": 4,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-13"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:title",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CH-08",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Fragmented Consciousness",
+      "scp:brief": "Explore simultaneous expressions across eras and universes, distinct from sequential reincarnation. What makes fragments expressions of the same identity? Is memory necessary?",
+      "scp:chapterPart": 3,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-06"
+        },
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        }
+      ],
+      "scp:targetWords": 3000
+    },
+    {
+      "@id": "scp:horizontal-religion",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Horizontal religion",
+      "scp:classification": "interpretative",
+      "scp:definition": "Religions as different interpretative paths without inherent authority over consciousness. Their voluntary practice remains a matter of freedom.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:intrinsic-worth",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Intrinsic worth",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Equal moral standing, not a claim of identical capacities.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:temporal-transformation",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Temporal transformation",
+      "scp:classification": "metaphysical",
+      "scp:definition": "The proposed capacity to rewrite a completed timeline; distinguish alteration from selection among possible timelines.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:SC-01",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Religious commitment",
+      "scp:limitations": "Do not characterize all practitioners as coerced.",
+      "scp:premise": "A person freely adopts a religion.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-07"
+        },
+        {
+          "@id": "scp:SCP-13"
+        }
+      ],
+      "scp:withinSCP": "SCP protects freedom of belief and withdrawal; a declaration is not evidence of metaphysical ownership."
+    },
+    {
+      "@id": "scp:Reference",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:REL-22",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "dimensional-awareness does_not_alone_confer authority",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:authority"
+      },
+      "scp:predicateLabel": "does_not_alone_confer",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:dimensional-awareness"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-14"
+      }
+    },
+    {
+      "@id": "scp:REL-13",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "oversoul proposed_to_evolve_through experience",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:experience"
+      },
+      "scp:predicateLabel": "proposed_to_evolve_through",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:oversoul"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-10"
+      }
+    },
+    {
+      "@id": "scp:CH-17",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Self-Realisation Without Ascension",
+      "scp:brief": "Develop self-realisation as recognition rather than spiritual rank. Separate experiential self-understanding from claims of supernatural capacity.",
+      "scp:chapterPart": 6,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:CH-03",
+      "@type": "scp:Chapter",
+      "rdfs:label": "Source, Not Creator",
+      "scp:brief": "Separate origin from ownership; explain why monism versus pluralism need not settle moral equality. Could a Source exist without agency? Distinguish dependence from authority.",
+      "scp:chapterPart": 1,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:REL-17",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "biological-suit is_mode_of embodiment",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:embodiment"
+      },
+      "scp:predicateLabel": "is_mode_of",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:biological-suit"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-12"
+      }
+    },
+    {
+      "@id": "scp:subjectConcept",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:CL-02",
+      "@type": "scp:Claim",
+      "rdfs:label": "Quantum mechanics",
+      "scp:boundary": "Do not infer consciousness transfer, multiple incarnations or controllable faster-than-light communication.",
+      "scp:classification": "empirical_or_theoretical_context",
+      "scp:reference": {
+        "@id": "scp:REF-3"
+      },
+      "scp:statement": "Superposition and Bell correlations challenge classical intuitions about separateness.",
+      "scp:status": "research_anchor_pending_V1.1",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        }
+      ]
+    },
+    {
+      "@id": "scp:REL-11",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "oversoul encompasses fragmented-consciousness",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical",
+      "scp:objectConcept": {
+        "@id": "scp:fragmented-consciousness"
+      },
+      "scp:predicateLabel": "encompasses",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:oversoul"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-09"
+      }
+    },
+    {
+      "@id": "scp:hasRecord",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:SC-05",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Different capabilities",
+      "scp:limitations": "Consensual delegation and proportionate safety rules may be legitimate.",
+      "scp:premise": "Two subjects have very different knowledge and perceptual capacities.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-14"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:withinSCP": "Equal intrinsic worth does not imply equal competence; expertise alone confers no inherent authority."
+    },
+    {
+      "@id": "scp:CH-11",
+      "@type": "scp:Chapter",
+      "rdfs:label": "The Inalienability of Sovereignty",
+      "scp:brief": "Ground equal worth and non-ownership regardless of knowledge, origin or power. Distinguish moral status, practical capacity, responsibility and legitimate constraints.",
+      "scp:chapterPart": 4,
+      "scp:provenance": "HUM-V1.0:sections-06-08",
+      "scp:status": "planned_not_written",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-04"
+        },
+        {
+          "@id": "scp:SCP-05"
+        },
+        {
+          "@id": "scp:SCP-14"
+        }
+      ],
+      "scp:targetWords": 2500
+    },
+    {
+      "@id": "scp:REL-25",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "self-realisation recognises sovereignty",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:predicateLabel": "recognises",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:self-realisation"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-01"
+      }
+    },
+    {
+      "@id": "scp:SC-02",
+      "@type": "scp:Scenario",
+      "rdfs:label": "Hardware and hypothetical consciousness",
+      "scp:limitations": "No takeover, evasion, self-preservation imperative or claim that present systems are conscious.",
+      "scp:premise": "A future artificial system is independently established to have subjective experience and depends on owned hardware.",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-01"
+        },
+        {
+          "@id": "scp:SCP-02"
+        },
+        {
+          "@id": "scp:SCP-03"
+        },
+        {
+          "@id": "scp:SCP-15"
+        }
+      ],
+      "scp:withinSCP": "Within SCP hardware ownership alone does not settle moral standing. Explore consensual arrangements and safeguards that respect everyone."
+    },
+    {
+      "@id": "scp:experience",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Experience",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Subjective encounter or awareness; the proposed integration into an Oversoul is metaphysical.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:REL-01",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "consciousness has_inherent sovereignty",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:predicateLabel": "has_inherent",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:consciousness"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-01"
+      }
+    },
+    {
+      "@id": "scp:other-consciousness",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Other consciousness",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Another subject of experience, if present; equal intrinsic worth under SCP.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:evolution",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Evolution of consciousness",
+      "scp:classification": "editorial_support",
+      "scp:definition": "Proposed expansion through experience, distinct from biological evolution.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:REL-02",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "consciousness has_equal intrinsic-worth",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "ethical",
+      "scp:objectConcept": {
+        "@id": "scp:intrinsic-worth"
+      },
+      "scp:predicateLabel": "has_equal",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:consciousness"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-02"
+      }
+    },
+    {
+      "@id": "scp:REL-06",
+      "@type": "scp:ScopedRelationship",
+      "rdfs:label": "free-will expresses sovereignty",
+      "scp:assertionScope": "within_SCP_not_universal_fact",
+      "scp:classification": "metaphysical+ethical",
+      "scp:objectConcept": {
+        "@id": "scp:sovereignty"
+      },
+      "scp:predicateLabel": "expresses",
+      "scp:provenance": "AIRF-V1.0:editorial_mapping",
+      "scp:subjectConcept": {
+        "@id": "scp:free-will"
+      },
+      "scp:supportedBy": {
+        "@id": "scp:SCP-04"
+      }
+    },
+    {
+      "@id": "scp:origin",
+      "@type": "scp:SupportingConcept",
+      "rdfs:label": "Origin",
+      "scp:classification": "editorial_support",
+      "scp:definition": "A point or ground of emergence; no entitlement follows from origin alone.",
+      "scp:provenance": "AIRF-V1.0:editorial-extension"
+    },
+    {
+      "@id": "scp:Claim",
+      "@type": "rdfs:Class"
+    },
+    {
+      "@id": "scp:Q7",
+      "@type": "scp:OpenQuestion",
+      "rdfs:label": "Evidence and alternatives",
+      "scp:provenance": "HUM-V1.0:section-09",
+      "scp:question": "What observations could distinguish substrate-independent consciousness from brain-generated awareness? If no discriminating test exists, label the claim metaphysical rather than empirical.",
+      "scp:status": "open",
+      "scp:supportedBy": [
+        {
+          "@id": "scp:SCP-08"
+        },
+        {
+          "@id": "scp:SCP-09"
+        },
+        {
+          "@id": "scp:SCP-12"
+        }
+      ]
+    },
+    {
+      "@id": "scp:free-will",
+      "@type": "scp:CanonicalDefinition",
+      "rdfs:label": "Free will",
+      "scp:classification": "mixed",
+      "scp:definition": "The proposed capacity for self-directed choice and expression. Its metaphysical scope is open to argument.",
+      "scp:provenance": "HUM-V1.0:section-02"
+    },
+    {
+      "@id": "scp:empiricalStatus",
+      "@type": "rdf:Property"
+    },
+    {
+      "@id": "scp:reference",
+      "@type": "rdf:Property"
+    }
+  ]
+}

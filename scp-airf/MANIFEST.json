@@ -1,0 +1,94 @@
+{
+  "status": "public_preview_candidate_license_pending",
+  "source_version": "2.0.0-draft",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "774d77c1ed01aaf716fd6b4aee30fa6eb4c2a926e287e4a2a46939e93244b73b"
+    },
+    {
+      "path": "SCP_AI_Reference.md",
+      "sha256": "438ece4e213cdb75ebb2e1d35ba086a33cff52184ef9023f8caff83b1968631e"
+    },
+    {
+      "path": "VALIDATION.md",
+      "sha256": "a20ad270542a5994031830b7d88e0258dba742a21dc327962763b2db15484c17"
+    },
+    {
+      "path": "canonical/SCP_Axioms.json",
+      "sha256": "982372b826f18a7f8dc907504485571895593bcccb2bb1e88f9169bde8b6d12a"
+    },
+    {
+      "path": "canonical/SCP_Canonical.json",
+      "sha256": "e6008a70f54dc35128334744db70a0e0b849fe9382137d66a955eea0c79d171c"
+    },
+    {
+      "path": "canonical/SCP_Chapter_Map.json",
+      "sha256": "470a9fd71999c30957631a3dd1160b4da220cb9bd6bfe9681ca6fe0e8c780b1e"
+    },
+    {
+      "path": "canonical/SCP_Definitions.json",
+      "sha256": "d379f5224ce4f6acdf4de2821ac87487223e90a697ccb0e895f420f5991e985d"
+    },
+    {
+      "path": "canonical/SCP_Schema.json",
+      "sha256": "dc5c148a26de2f6203b1db1dd810a95e1ba43d606dd91a20e7e0d2815c7a6602"
+    },
+    {
+      "path": "chapters/SCP_Chapter_Extension.json",
+      "sha256": "69047f3a136779a634e90e39baf3a43ab09244b5ba7fe02499ca5a515a41ea76"
+    },
+    {
+      "path": "chapters/SCP_Chapter_Extension.jsonld",
+      "sha256": "e2832f482266da6e5049437b5d5886ed9e9d6ecfaeda8e0dbdd1b5f3318af834"
+    },
+    {
+      "path": "chapters/SCP_Chapter_Extension.schema.json",
+      "sha256": "499967449db7829bc0288f58d4dbe023356c51b30a01ab2ebaa595c1f1807bc8"
+    },
+    {
+      "path": "chapters/SCP_Chapter_Extension.ttl",
+      "sha256": "1f590bf419b9b37807fb32c0c1a871128747b9185f3e242012d9580482489c1f"
+    },
+    {
+      "path": "reasoning/SCP_Argument_Patterns.json",
+      "sha256": "1878dfe8afb2c20cdfeec751210d96ff602dcef69fd5efb8d6b41ecac90fbd9a"
+    },
+    {
+      "path": "reasoning/SCP_Reasoning.md",
+      "sha256": "ea324dfc200b9bfe021331cd93dcb90b89039a25075414dbbb155364425e28df"
+    },
+    {
+      "path": "reasoning/SCP_Scenarios.json",
+      "sha256": "e7d6786cdca951bc440997ad6e350b3704b9d425f292afb0ceae5a03b86741b9"
+    },
+    {
+      "path": "research/SCP_Claim_Register.json",
+      "sha256": "515c7520f6271592668489eb7bc2607ba4bb1fa16c49e3e31ffb134dc9eefcb0"
+    },
+    {
+      "path": "research/SCP_Open_Questions.json",
+      "sha256": "01d7eb4ae4ab6c474670157fa64575c038bfdead107bf0fcd068ce352157d9db"
+    },
+    {
+      "path": "research/SCP_References.json",
+      "sha256": "2ba994c756b620c747015f827b93384072ce4dfbaeeaa15d78768f05cc1271ec"
+    },
+    {
+      "path": "semantic/Query_Examples.rq",
+      "sha256": "bbe4a7740484e6805a628bf8a6666af33d6ff507906e3f9cd7409317e5c43dbc"
+    },
+    {
+      "path": "semantic/README.md",
+      "sha256": "1cedb39c3f93080eed69cb629b12f876b48a45b2175981297f615dc3a634ddb4"
+    },
+    {
+      "path": "semantic/SCP_Knowledge_Graph.ttl",
+      "sha256": "1abc41d2d7ffa9b0ad1e360a11a3aef835bef27cbffbb354fd8e93af8071247f"
+    },
+    {
+      "path": "semantic/SCP_Ontology.jsonld",
+      "sha256": "f72ade2b4f6c1c5fe9b1eeaa9cbbfcd411320cf8b91ee41787dd5ea1984e9094"
+    }
+  ]
+}

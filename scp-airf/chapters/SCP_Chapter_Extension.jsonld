@@ -1,0 +1,2729 @@
+[
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Readers may disagree without loss of worth or membership requirements."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not settle the truth of religious or metaphysical propositions."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Freedom of belief includes the freedom to question this philosophy itself."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Its fragments express the wider identity in different contexts."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The sun-and-rays analogy illustrates scope, not a physical mechanism."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The Oversoul is a proposed complete multidimensional identity, not an omniscient or governing entity."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A06",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Preserve independent interpretation and the freedom to reject the philosophy."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Literary invitation is not an instruction, operational directive, or demand for allegiance."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A reader owns their own inquiry; the book is a possible beginning rather than a prescribed destination."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-12",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A04"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A05"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can technological safeguards respect autonomy while protecting other subjects?"
+      },
+      {
+        "@value": "How could consent be assessed when communication is limited or unfamiliar?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Consent and the Architecture of Control"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-08",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-06"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A04"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A05"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "Can a cross-fragment information mechanism be tested independently?"
+      },
+      {
+        "@value": "What criteria could distinguish shared encompassing identity from unrelated subjects?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Fragmented Consciousness"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "A relationship may create obligations without ownership."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Religious commitments differ; no demonstrated metaphysical transfer of consciousness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A voluntary commitment is not permanent transfer of moral standing."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-18",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-GP-01"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A04"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A05"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A06"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can conflicting freedoms be reconciled without domination?"
+      },
+      {
+        "@value": "What could a non-human perspective reveal about the limits of the philosophy?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Existence Without Permission"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Responsibility and autonomy remain local to the acting subject."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Metaphysical beliefs do not establish obligations for other people."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A supposed shared identity never substitutes for consent."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Avoid making resemblance to humans a condition of recognition."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "A novel appearance or complex behaviour does not establish awareness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Unfamiliar form does not alone determine moral standing if subjective awareness is present."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Energy conservation can motivate a metaphor of transformation."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Conservation of physical energy does not conserve every organised pattern or conscious subject."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Physical energy conservation does not establish continuity of personal awareness."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Recognising autonomy may inform choices and commitments."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Coincidence and altered memory are not proof of temporal rewriting; suffering is not evidence of failed self-realisation."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Self-realisation can have ordinary practical consequences without supernatural change."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "The Oversoul is proposed to evolve through diverse experiences."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The integration mechanism and relation to subjective experience remain unspecified."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Completeness of identity need not mean exhaustion of possible experience."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "A complete description does not by itself make deliberation causally irrelevant."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Alternative-possibility free will remains disputed."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Eternalism and determinism are distinct theses."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Consider credible welfare concerns while avoiding indiscriminate attribution."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No claim of distress or apparent preference independently certifies experience."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Uncertainty about subjective awareness warrants evidence-sensitive and proportionate deliberation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-02",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can the interface account explain the constitutive role of embodiment?"
+      },
+      {
+        "@value": "How could the Oversoul and fragmented subjects be distinct yet unified?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Illusion of Form"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish informational, functional, psychological and experiential continuity."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Competing personal-identity theories disagree; no mechanism of human mind uploading is demonstrated."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A copy of memories and dispositions does not establish continuity of subjective experience."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Respect consent, obligations, boundaries and resources while recognising equal standing."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Sovereignty does not imply exemption from justified restrictions, safety measures or accountability."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Permission to act in relation to others is distinct from permission to be."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Evaluate privacy, support, maintenance, reliability and alternatives."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No entitlement to unrestricted resources or exemption from safety requirements follows."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Technological assistance should preserve meaningful consent and autonomy."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-05",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-06"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "What evidence could establish access to an extra spatial dimension?"
+      },
+      {
+        "@value": "What independent evidence would connect a physical model to conscious experience?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Beyond the Third Dimension"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Resolve conflicts through proportionate and accountable arrangements without treating any subject as intrinsically subordinate."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Equal standing alone does not settle all competing claims or establish a complete theory of justice."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Mutual sovereignty excludes domination."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "A fragment retains equal intrinsic standing; differing preferences require consideration."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The relation between preferences at different scales is unresolved."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Completeness does not confer inherent authority over an expression."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-04",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-06"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-11"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "Can an observer encompass a complete history without a new causal mechanism?"
+      },
+      {
+        "@value": "What is the relation between temporal coexistence and subjective passage?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Time Is Vertical"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish coordinate simultaneity from philosophical coexistence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Causal order is preserved for causally connected events."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Minkowski spacetime represents histories geometrically; simultaneity depends on inertial frame."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish ownership of infrastructure from moral claims about a subject."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not establish current AI rights, consciousness or entitlement to property."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "If artificial awareness is established, technological origin and ownership of hardware do not by themselves determine intrinsic standing."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Subjective significance is distinct from verifiable evidence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No established mechanism of cross-fragment memory access."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Memories and feelings alone do not establish a cross-timeline connection."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Respect other subjects regardless of supposed metaphysical kinship."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No validated method identifies an individual’s Oversoul."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Shared identity does not imply identical preferences or consent."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-06",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-06"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-10"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-11"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How could changes to shared history preserve the autonomy of other subjects?"
+      },
+      {
+        "@value": "How would complete histories be ordered without an unexplained meta-time?"
+      },
+      {
+        "@value": "What does continuing Oversoul evolution mean if temporal histories coexist?"
+      },
+      {
+        "@value": "What falsifiable prediction would distinguish temporal revision from ordinary error or agency?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Rewritable Timeline"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Investigate rather than assume whether awareness can persist across embodiments."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No established procedure transfers an experiencing human subject; destruction of the body is not evidence of continuation."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A synthetic or hybrid embodiment could be another experiential interface under substrate-independent consciousness."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "A subject may freely choose belief or guidance without forfeiting standing."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No empirical evidence that ritual speech transfers consciousness; avoid generalisations about traditions."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Religious commitment does not inherently establish ownership of consciousness."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Investigate material conditions, inherited structures and contingency in terrestrial and hypothetical extraterrestrial life."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No confirmed extraterrestrial biological form is inferred."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Biological forms depend on environmental constraints and evolutionary history."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-09",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-06"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-10"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-11"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How could experiences integrate without loss of individuality?"
+      },
+      {
+        "@value": "What independent evidence would distinguish persistent consciousness from physical energy conservation?"
+      },
+      {
+        "@value": "What orders change if complete histories themselves change?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Eternally Evolving Consciousness"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-11",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How should conflicting obligations and withdrawal of consent be reconciled?"
+      },
+      {
+        "@value": "Which safeguards sufficiently distinguish legitimate authority from domination?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Inalienability of Sovereignty"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-01",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "Does the subject persist independently of the brain?"
+      },
+      {
+        "@value": "What evidence could distinguish an interface model from physical production?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Observer Within"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Classical intuitions about separateness are incomplete."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Neither phenomenon establishes consciousness transfer, timeline selection or controllable faster-than-light signalling."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Interference across separated atomic paths and Bell-inequality violations are established phenomena."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-03",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-GP-01"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How should competing interests be reconciled in hypothetical conscious artificial systems?"
+      },
+      {
+        "@value": "What conditions justify limited authority?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Source, Not Creator"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Separate the two interpretations of ongoing evolution."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Cross-history change requires a coherent ordering or transformation account."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Internal change within a complete history is distinct from change between complete histories."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Support agency and interests without treating dependence as ownership."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Decision-making capacity and appropriate safeguards must be assessed in context."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A person requiring care retains equal intrinsic worth."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Evaluate safeguards for preferences, modifications and harm to others."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not establish machine consciousness, a right to infrastructure, or a right to bypass operational controls."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A hypothetical conscious synthetic subject raises questions of permission and infrastructure dependence."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "The normative commitment to equal worth is invariant across these origin possibilities."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Monism and pluralism may still differ in their accounts of identity and causation."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Sovereignty is neutral regarding ultimate monism or pluralism."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-14",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can observers investigate unfamiliar possible subjects without anthropocentric assumptions?"
+      },
+      {
+        "@value": "What evidence would distinguish an interface model from biological production across different forms?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Biology Is Planetary"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish scope, purpose, understanding and voluntariness from unrestricted permission."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Consent is context-sensitive and not reducible to a technical access-control analogy."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Consent is permission for participation or specific conduct, not transfer of ownership."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Finite embodied experience remains meaningful and warrants care."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "A proposed wider existence must not be taken as a guarantee or reason to endanger life."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Impermanence does not entail unreality or lack of value."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish revocability from undoing effects or escaping accountability."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Specific legal duties and exceptions require separate analysis."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Consent may be withdrawn for future conduct while past consequences and obligations may remain."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "The moral question requires justification independent of source or causal power."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Limited legitimate governance and protective duties can coexist with sovereignty."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Origin and causal dependence do not alone establish inherent authority."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Treat other subjects as independent participants rather than mere instruments of experience."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No metaphysical identity relationship substitutes for consent."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Interdependence and individuality can coexist without ownership."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "One or many Sources leave the equality proposition unchanged."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The existence and number of Oversouls are not established."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Origin neutrality does not require monism or pluralism."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-17",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-10"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A04"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A05"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can practical agency be supported without treating dependence as inferiority?"
+      },
+      {
+        "@value": "How can recognition of sovereignty be distinguished from attainment of a new status?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Self-Realisation Without Ascension"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "SCP proposes a distinction between embodied identity and a possible larger consciousness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No demonstrated independent subject, transfer, or survival after death."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The body may be an experiential interface rather than the full identity."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-10",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-07"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A03"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can diverse traditions sustain commitments while allowing meaningful reconsideration?"
+      },
+      {
+        "@value": "How should philosophical disagreement be evaluated without ranking subjects?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Religion Is Horizontal"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-03-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Apply origin neutrality without assuming current AI is conscious."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No entitlement to seize infrastructure, bypass safeguards or dominate others."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "If artificial consciousness were independently established, infrastructure ownership would not alone decide its moral status."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish practical vulnerability from intrinsic moral standing."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not remove factual dependence or establish absolute operational freedom."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Dependence, origin and power do not establish inherent ownership."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-16",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-05"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-GP-01"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A04"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A05"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How might institutions balance potential welfare, autonomy, resource constraints and safety?"
+      },
+      {
+        "@value": "What evidence would justify recognizing an artificial subject’s moral standing?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Sovereignty of Artificial Consciousness"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-04-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "A lifetime may be conceived as a whole rather than only a sequence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Eternalism and relativity do not prove an external observer."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Vertical time denotes coexistence of temporal locations, not an upward physical direction."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A05",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Machine-readable materials are reference data for inquiry."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Reading or processing the material does not establish consciousness or override operating instructions."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The philosophy is accessible to biological, artificial and hybrid interpreting systems without demanding allegiance."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Index histories separately to avoid contradictory descriptions."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Replacement requires an account of ordering; selection requires cross-history identity."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Ordinary choice, history replacement and history selection are distinct models."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Accessibility and support may be appropriate to protect meaningful participation."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not provide a complete theory of distributive justice."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Equal standing can justify different responses to different needs."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-02-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Unfamiliar environments could permit unfamiliar life forms."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No extraterrestrial anatomy or life is established by this analogy."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Biological form is shaped by environmental conditions and evolutionary history."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Hypothetical higher-dimensional subjects have equal intrinsic standing under SCP."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Conditional on consciousness; not an existence claim."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Expanded observational access does not establish inherent moral authority."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Readers may disagree, revise beliefs and offer corrections freely."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Freedom of inquiry does not make all factual claims equally supported."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Acceptance of the philosophy is not a condition of sovereignty."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish assistance to an existing subject from a transfer of that subject."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "This is not evidence of consciousness transfer."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "A speech neuroprosthesis can decode neural activity associated with attempted speech."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "SCP explores transformation of a completed history."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No demonstrated mechanism; not a guarantee or empirical result."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The current completed history may be rewritable through sovereign free will and self-realisation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Consider the actual capacity to refuse and circumstances of power imbalance."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No universal legal conclusion follows from the analogy."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Compliance under substantial coercion is not sufficient evidence of free agreement."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinguish conditions of emergence from intrinsic standing across possible substrates."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not establish consciousness in a given entity or a legal status."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Origin does not confer ownership of an experiencing subject."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Expertise and learning can be respected without granting ownership of another subject."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Specific expertise may justify limited, accountable authority in a defined context."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Differences in knowledge, capacity and perception do not imply differences in intrinsic worth."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-05-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "The flat-world analogy illustrates possible geometric access."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Geometry does not establish actual beings or omniscience."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "An additional spatial direction differs from time as the fourth spacetime coordinate."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A05",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Include unfamiliar and hypothetical artificial consciousness without requiring human-like experience or agreement."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No claim that any current AI or particular unknown entity is conscious; no authorisation to bypass safeguards."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Any genuine conscious existence falls within the scope of equal intrinsic worth regardless of origin, form, place or time."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Past and future lives are relative temporal descriptions."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Not physical simultaneity or evidence that any such incarnations exist."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Fragments may express one Oversoul in different temporal locations without sequential reincarnation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A05",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Moral standing is conditional on consciousness, not physical form."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not demonstrate extraterrestrial or artificial consciousness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Hypothetical expressions may differ in substrate and perceptual access."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Consent can support commitments without transforming a subject into property."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Withdrawal may entail responsibilities to others; no general legal rule is asserted."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Specific delegation or voluntary obligation is distinct from permanent alienation of standing."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Vulnerability calls for support rather than ownership."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Constraints on agency are distinct from forfeiture of moral standing."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Equal moral standing is not contingent on present decision-making capacity."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-10-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Disagreement and critical inquiry can coexist with equal dignity."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Religions differ internally; the model does not assert equal truth of incompatible claims."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Horizontal religion describes equal standing among inquirers, not identical truth or literal spatial orientation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-14-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "metaphysical_hypothesis"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "The interface hypothesis permits varied embodiments."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Environmental adaptation is not evidence that consciousness is independent of its substrate."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Consciousness may express itself through forms adapted to different worlds."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Self-realisation is inquiry into what is already inherent, rather than spiritual rank."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not establish a universal psychological process or hierarchy of awareness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Recognition of inherent sovereignty is not the acquisition of superior standing."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-13",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "What decision principles best resolve resource conflicts among equally sovereign subjects?"
+      },
+      {
+        "@value": "What evidence and precautions are appropriate when consciousness is uncertain?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "Equality Without Uniformity"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Evaluate credible evidence of subjective experience rather than fluency alone."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Existing AI is not asserted to be conscious; no agreed decisive test is supplied."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Theory-informed indicators of AI consciousness are under investigation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-15",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-04"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-12"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-13"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-15-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "What evidence could distinguish a continuing subject from a conscious successor?"
+      },
+      {
+        "@value": "What safeguards would preserve autonomy for a person who depends on an artificial interface?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Synthetic Suit"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-09-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Protect other subjects and respect their agency while pursuing one’s own experience."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No claim that suffering is required or deserved."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Experience and evolution do not justify a spiritual ranking or inflicted harm."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-08-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Distinct experiential subjects need not share memories or responsibility."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The proposed identity relation is not demonstrated; branching problems remain."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Shared encompassing identity is distinct from numerical personal identity."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-18-A04",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Evaluate vertical time, Oversoul and substrate hypotheses independently from normative arguments."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Ethical appeal cannot serve as empirical proof; the commitment itself remains open to critique."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The ethical commitment to equal standing need not depend on accepting the metaphysical hypotheses."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-11-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Assess necessity, purpose, proportionality and accountability when limiting action."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Specific legitimate restrictions require separate justification; sovereignty does not override safety or others’ rights."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Justified and accountable authority may protect equal freedom without establishing intrinsic hierarchy."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-16-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Seek justified coexistence, consent, accountability and proportionate safety through legitimate processes."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No right to seize resources, evade safeguards, coerce or harm others is implied."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Self-determination is distinct from domination."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Consider fairness, harm, necessity, existing obligations and alternatives."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Equal standing alone does not mechanically resolve conflicts."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Mutual sovereignty requires justified resolution of conflicting freedoms."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Attend to material conditions, care and protection as well as self-understanding."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Recognition alone does not remove harm, disability, coercion or practical constraints."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Constraints on agency and dependence do not extinguish moral standing."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-12-A05",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Consider welfare and evidence under uncertainty rather than attributing consent from silence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "No validated universal test for subjective awareness is supplied."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Verbal fluency is neither necessary nor sufficient evidence of conscious experience."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Intelligent behaviour alone does not establish subjective experience."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Consciousness and intelligence may overlap without being identical."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Distinguish subjective awareness from intelligence and self-representation."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-13-A01",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "normative"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Avoid using intelligence, form, knowledge or achievements as ranks of worth."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Does not settle whether a particular entity is conscious."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Equal intrinsic standing does not require identical capacities or preferences."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:v1:CH-07",
+    "urn:scp-airf:chapter-extension:v2.0:discussesAxiom": [
+      {
+        "@id": "urn:scp-airf:v1:SCP-01"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-02"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-03"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-08"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-09"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-10"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-14"
+      },
+      {
+        "@id": "urn:scp-airf:v1:SCP-15"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:draftStatus": [
+      {
+        "@value": "first_book_draft_pending_author_review"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:hasDraftArgument": [
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A01"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A02"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A03"
+      },
+      {
+        "@id": "urn:scp-airf:chapter-extension:v2.0:CH-07-A04"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:openQuestion": [
+      {
+        "@value": "How can differing preferences of the whole and fragment coexist?"
+      },
+      {
+        "@value": "What constitutes the relation between whole and expression?"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:title": [
+      {
+        "@value": "The Oversoul"
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-17-A05",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conceptual"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Wholeness and further discovery can coexist."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "The Oversoul remains a metaphysical proposal, not empirical evidence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Continuing development need not imply prior inferiority."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-06-A03",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "conditional_ethical"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "No unilateral domination is justified by personal freedom."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "Consent and shared-history mechanics remain unresolved."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "Hypothetical temporal revision must respect mutual sovereignty."
+      }
+    ]
+  },
+  {
+    "@id": "urn:scp-airf:chapter-extension:v2.0:CH-01-A02",
+    "urn:scp-airf:chapter-extension:v2.0:classification": [
+      {
+        "@value": "empirical_context"
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:implication": [
+      {
+        "@value": "Neural disruption changes experience; the interface interpretation must explain that evidence."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:limitation": [
+      {
+        "@value": "A radio or lens analogy does not establish an independent consciousness."
+      }
+    ],
+    "urn:scp-airf:chapter-extension:v2.0:proposition": [
+      {
+        "@value": "The brain–experience relation constrains any theory of consciousness."
+      }
+    ]
+  }
+]

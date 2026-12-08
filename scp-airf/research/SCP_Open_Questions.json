@@ -1,0 +1,84 @@
+[
+  {
+    "id": "Q1",
+    "title": "The completed yet mutable timeline",
+    "question": "If all events coexist, what distinguishes a revised history from a different possible history? What orders revisions if there is no external time? Consider logical consistency, not simply possibility.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-06",
+      "SCP-11"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q2",
+    "title": "Evolution without succession",
+    "question": "If the Oversoul is complete in temporal scope, what does it mean to acquire or integrate experiences? Distinguish completeness of identity from completeness of knowledge.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-06",
+      "SCP-09",
+      "SCP-10"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q3",
+    "title": "Many rays, one identity",
+    "question": "If fragments possess independent first-person perspectives, what makes them one Oversoul? The sun analogy illustrates relation but does not settle the problem of subject unity.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-09"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q4",
+    "title": "Shared timelines",
+    "question": "If two sovereign agents choose incompatible outcomes, how is shared experience resolved without overriding either? Consider the limits of individual choice and distinguish agency from omnipotence.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-04",
+      "SCP-11",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q5",
+    "title": "The digital duplicate",
+    "question": "Imagine a machine that reproduces a person’s memories and behaviour while the original remains alive. What criterion would establish continuity of experience rather than duplication?",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12",
+      "SCP-13"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q6",
+    "title": "The consent paradox",
+    "question": "Can a person permanently waive autonomy in the name of freedom? Distinguish voluntary delegation, continuing consent, ordinary obligations and coercion.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-05",
+      "SCP-13",
+      "SCP-15"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  },
+  {
+    "id": "Q7",
+    "title": "Evidence and alternatives",
+    "question": "What observations could distinguish substrate-independent consciousness from brain-generated awareness? If no discriminating test exists, label the claim metaphysical rather than empirical.",
+    "status": "open",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-09",
+      "SCP-12"
+    ],
+    "provenance": "HUM-V1.0:section-09"
+  }
+]

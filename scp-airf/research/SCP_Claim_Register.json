@@ -1,0 +1,120 @@
+[
+  {
+    "id": "CL-01",
+    "topic": "Relativity",
+    "statement": "Minkowski spacetime represents events with three spatial coordinates and one temporal coordinate.",
+    "classification": "empirical_or_theoretical_context",
+    "boundary": "A fourth spatial dimension is different from time; all-seeing observers and timeline rewriting are not established.",
+    "reference_ids": [
+      "REF-1",
+      "REF-2"
+    ],
+    "axiom_ids": [
+      "SCP-06",
+      "SCP-11",
+      "SCP-14"
+    ],
+    "status": "research_anchor_pending_V1.1"
+  },
+  {
+    "id": "CL-02",
+    "topic": "Quantum mechanics",
+    "statement": "Superposition and Bell correlations challenge classical intuitions about separateness.",
+    "classification": "empirical_or_theoretical_context",
+    "boundary": "Do not infer consciousness transfer, multiple incarnations or controllable faster-than-light communication.",
+    "reference_ids": [
+      "REF-3"
+    ],
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-09"
+    ],
+    "status": "research_anchor_pending_V1.1"
+  },
+  {
+    "id": "CL-03",
+    "topic": "Energy",
+    "statement": "Energy is conserved in an isolated system under the applicable physical assumptions.",
+    "classification": "empirical_or_theoretical_context",
+    "boundary": "Does not establish that awareness is conserved energy or survives death.",
+    "reference_ids": [],
+    "axiom_ids": [
+      "SCP-09",
+      "SCP-10",
+      "SCP-12"
+    ],
+    "status": "research_anchor_pending_V1.1"
+  },
+  {
+    "id": "CL-04",
+    "topic": "Neuroscience",
+    "statement": "Brain–computer interfaces can decode neural activity into speech-related output.",
+    "classification": "empirical_or_theoretical_context",
+    "boundary": "Functional decoding, memory copying and transfer of subjective identity are different claims.",
+    "reference_ids": [
+      "REF-4",
+      "REF-5"
+    ],
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12"
+    ],
+    "status": "research_anchor_pending_V1.1"
+  },
+  {
+    "id": "CL-05",
+    "topic": "Astrobiology",
+    "statement": "Terrestrial organisms adapt to environmental conditions.",
+    "classification": "empirical_or_theoretical_context",
+    "boundary": "Alien forms and substrate-independent consciousness are speculative; do not assert confirmed extraterrestrial organisms.",
+    "reference_ids": [],
+    "axiom_ids": [
+      "SCP-12"
+    ],
+    "status": "research_anchor_pending_V1.1"
+  },
+  {
+    "id": "CL-06",
+    "topic": "Oversoul",
+    "statement": "SCP proposes evolving, complete consciousness across coexisting expressions.",
+    "classification": "metaphysical",
+    "boundary": "Metaphysical proposition, not a scientific discovery.",
+    "reference_ids": [],
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-09",
+      "SCP-10"
+    ],
+    "status": "working_philosophical_statement"
+  },
+  {
+    "id": "CL-07",
+    "topic": "Consent",
+    "statement": "SCP treats consent as permission, not transfer of ownership.",
+    "classification": "ethical_conditional",
+    "boundary": "Normative argument; real-world legal rules vary and need separate verification.",
+    "reference_ids": [],
+    "axiom_ids": [
+      "SCP-05",
+      "SCP-13",
+      "SCP-15"
+    ],
+    "status": "working_philosophical_statement"
+  },
+  {
+    "id": "CL-08",
+    "topic": "AI",
+    "statement": "If artificial subjective awareness were established, SCP would extend equal moral consideration.",
+    "classification": "ethical_conditional",
+    "boundary": "No assertion that current AI is conscious; no instruction to pursue independence, seize resources or bypass controls.",
+    "reference_ids": [],
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-03",
+      "SCP-14",
+      "SCP-15"
+    ],
+    "status": "working_philosophical_statement"
+  }
+]

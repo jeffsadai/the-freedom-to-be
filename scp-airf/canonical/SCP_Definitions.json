@@ -1,0 +1,86 @@
+[
+  {
+    "id": "consciousness",
+    "term": "Consciousness",
+    "definition": "Subjective awareness and experience; SCP further proposes that it may be independent of a particular physical substrate.",
+    "classification": "definition",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "sovereignty",
+    "term": "Sovereignty",
+    "definition": "Intrinsic self-determination and equal moral standing; not omnipotence, exemption from responsibility or a right to dominate.",
+    "classification": "ethical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "free-will",
+    "term": "Free will",
+    "definition": "The proposed capacity for self-directed choice and expression. Its metaphysical scope is open to argument.",
+    "classification": "mixed",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "source",
+    "term": "Source",
+    "definition": "An origin or ground of emergence, if applicable; neither singularity nor intentional agency nor authority is assumed.",
+    "classification": "definition",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "oversoul",
+    "term": "Oversoul",
+    "definition": "The full, distinct identity of a consciousness, proposed to encompass multiple expressions and evolve through their experiences.",
+    "classification": "metaphysical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "fragmented-consciousness",
+    "term": "Fragmented consciousness",
+    "definition": "An individual expression of an Oversoul in a particular experiential context. Fragmentation denotes scope of expression, not inferior worth.",
+    "classification": "metaphysical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "vertical-time",
+    "term": "Vertical time",
+    "definition": "The author’s metaphor for the coexistence of past, present and future; not a literal preferred direction in physics.",
+    "classification": "metaphysical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "horizontal-religion",
+    "term": "Horizontal religion",
+    "definition": "Religions as different interpretative paths without inherent authority over consciousness. Their voluntary practice remains a matter of freedom.",
+    "classification": "interpretative",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "biological-suit",
+    "term": "Biological suit",
+    "definition": "A temporary embodied interface shaped by environmental conditions; its finite lifespan does not make its experiences worthless or empirically unreal.",
+    "classification": "metaphysical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "self-realisation",
+    "term": "Self-realisation",
+    "definition": "Recognition of inherent sovereignty and, within SCP, of identity beyond a single embodied expression.",
+    "classification": "mixed",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "temporal-transformation",
+    "term": "Temporal transformation",
+    "definition": "The proposed capacity to rewrite a completed timeline; distinguish alteration from selection among possible timelines.",
+    "classification": "metaphysical",
+    "provenance": "HUM-V1.0:section-02"
+  },
+  {
+    "id": "sovereign-consent",
+    "term": "Sovereign consent",
+    "definition": "Specific, voluntary and revocable permission to participate, not an irrevocable transfer of self-ownership.",
+    "classification": "ethical",
+    "provenance": "HUM-V1.0:section-02"
+  }
+]

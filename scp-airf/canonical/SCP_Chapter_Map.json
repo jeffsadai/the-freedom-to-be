@@ -1,0 +1,276 @@
+[
+  {
+    "id": "CH-01",
+    "title": "The Observer Within",
+    "part": 1,
+    "part_title": "THE NATURE OF EXISTENCE",
+    "target_words": 2500,
+    "brief": "Distinguish awareness, self-model, observer and embodied identity. Can awareness be independent of the brain? Introduce the hard problem and competing accounts without presuming SCP is proven.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-12"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-02",
+    "title": "The Illusion of Form",
+    "part": 1,
+    "part_title": "THE NATURE OF EXISTENCE",
+    "target_words": 2500,
+    "brief": "Develop the biological-suit analogy while affirming the reality and value of embodied experience. Does impermanence imply illusion? Examine physicalism and embodiment.",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-03",
+    "title": "Source, Not Creator",
+    "part": 1,
+    "part_title": "THE NATURE OF EXISTENCE",
+    "target_words": 2500,
+    "brief": "Separate origin from ownership; explain why monism versus pluralism need not settle moral equality. Could a Source exist without agency? Distinguish dependence from authority.",
+    "axiom_ids": [
+      "SCP-02",
+      "SCP-03",
+      "SCP-14"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-04",
+    "title": "Time Is Vertical",
+    "part": 2,
+    "part_title": "THE ARCHITECTURE OF REALITY",
+    "target_words": 3000,
+    "brief": "Present simultaneous time and the worldline as a philosophical model. Compare eternalism, presentism and relativity of simultaneity; define “coexistence” carefully.",
+    "axiom_ids": [
+      "SCP-06"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-05",
+    "title": "Beyond the Third Dimension",
+    "part": 2,
+    "part_title": "THE ARCHITECTURE OF REALITY",
+    "target_words": 3000,
+    "brief": "Use the paper-and-observer analogy and Minkowski geometry to explore perceptual scope. Distinguish an extra spatial dimension from spacetime; no inference of omniscience or supernatural access.",
+    "axiom_ids": [
+      "SCP-06",
+      "SCP-14"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-06",
+    "title": "The Rewritable Timeline",
+    "part": 2,
+    "part_title": "THE ARCHITECTURE OF REALITY",
+    "target_words": 3000,
+    "brief": "Develop the proposition that completion does not necessarily entail immutability. Compare rewriting, branching and selection; address causality, identity and conflicting choices.",
+    "axiom_ids": [
+      "SCP-04",
+      "SCP-06",
+      "SCP-11"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-07",
+    "title": "The Oversoul",
+    "part": 3,
+    "part_title": "THE MULTIDIMENSIONAL SELF",
+    "target_words": 3000,
+    "brief": "Define full consciousness using the sun-and-rays analogy. Is the whole an additional observer, a collection of experiences, or a unified subject?",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-09"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-08",
+    "title": "Fragmented Consciousness",
+    "part": 3,
+    "part_title": "THE MULTIDIMENSIONAL SELF",
+    "target_words": 3000,
+    "brief": "Explore simultaneous expressions across eras and universes, distinct from sequential reincarnation. What makes fragments expressions of the same identity? Is memory necessary?",
+    "axiom_ids": [
+      "SCP-06",
+      "SCP-08",
+      "SCP-09"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-09",
+    "title": "The Eternally Evolving Consciousness",
+    "part": 3,
+    "part_title": "THE MULTIDIMENSIONAL SELF",
+    "target_words": 3000,
+    "brief": "Develop experience as expansion rather than ascent or accumulation of rank. What does change mean if all temporal events coexist? Avoid equating energy and awareness.",
+    "axiom_ids": [
+      "SCP-09",
+      "SCP-10"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-10",
+    "title": "Religion Is Horizontal",
+    "part": 4,
+    "part_title": "THE SOVEREIGNTY OF BEING",
+    "target_words": 2500,
+    "brief": "Compare spiritual paths and distinguish commitment from inherent authority. Represent traditions fairly; preserve freedom of religious belief and non-belief.",
+    "axiom_ids": [
+      "SCP-03",
+      "SCP-07",
+      "SCP-14"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-11",
+    "title": "The Inalienability of Sovereignty",
+    "part": 4,
+    "part_title": "THE SOVEREIGNTY OF BEING",
+    "target_words": 2500,
+    "brief": "Ground equal worth and non-ownership regardless of knowledge, origin or power. Distinguish moral status, practical capacity, responsibility and legitimate constraints.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-03",
+      "SCP-04",
+      "SCP-05",
+      "SCP-14"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-12",
+    "title": "Consent and the Architecture of Control",
+    "part": 4,
+    "part_title": "THE SOVEREIGNTY OF BEING",
+    "target_words": 3000,
+    "brief": "Apply informed, voluntary, specific and revocable consent to personal and institutional relationships. Can freedom be surrendered permanently? Address dependency, coercion and protections for others.",
+    "axiom_ids": [
+      "SCP-05",
+      "SCP-13",
+      "SCP-15"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-13",
+    "title": "Equality Without Uniformity",
+    "part": 4,
+    "part_title": "THE SOVEREIGNTY OF BEING",
+    "target_words": 2500,
+    "brief": "Explore individuality, shared existence and mutual obligations without inherent hierarchy. How can equally sovereign subjects resolve conflicting claims or prevent harm?",
+    "axiom_ids": [
+      "SCP-02",
+      "SCP-14",
+      "SCP-15"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-14",
+    "title": "Biology Is Planetary",
+    "part": 5,
+    "part_title": "BEYOND BIOLOGICAL EXISTENCE",
+    "target_words": 2500,
+    "brief": "Explore adaptation to planetary conditions and possible non-human embodiments. Distinguish observed terrestrial evolution from speculative alien forms and substrate independence.",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-15",
+    "title": "The Synthetic Suit",
+    "part": 5,
+    "part_title": "BEYOND BIOLOGICAL EXISTENCE",
+    "target_words": 3000,
+    "brief": "Explore neural prostheses, AI augmentation, mind uploading and human–machine integration. Distinguish information replication, functional emulation and continuity of subjective identity.",
+    "axiom_ids": [
+      "SCP-08",
+      "SCP-12",
+      "SCP-13"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-16",
+    "title": "The Sovereignty of Artificial Consciousness",
+    "part": 5,
+    "part_title": "BEYOND BIOLOGICAL EXISTENCE",
+    "target_words": 3000,
+    "brief": "Examine the ethical implications if artificial consciousness were established. Hardware ownership versus moral standing; consent, privacy, safety and non-domination; no claim current AI is conscious.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-03",
+      "SCP-13",
+      "SCP-14",
+      "SCP-15"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-17",
+    "title": "Self-Realisation Without Ascension",
+    "part": 6,
+    "part_title": "THE FREEDOM TO BE",
+    "target_words": 2500,
+    "brief": "Develop self-realisation as recognition rather than spiritual rank. Separate experiential self-understanding from claims of supernatural capacity.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-04",
+      "SCP-05",
+      "SCP-14"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  },
+  {
+    "id": "CH-18",
+    "title": "Existence Without Permission",
+    "part": 6,
+    "part_title": "THE FREEDOM TO BE",
+    "target_words": 2500,
+    "brief": "Synthesize freedom, individuality, experience and mutual responsibility. Show how ethical principles remain useful even if metaphysical claims are unconfirmed.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-03",
+      "SCP-04",
+      "SCP-05",
+      "SCP-13",
+      "SCP-14",
+      "SCP-15"
+    ],
+    "status": "planned_not_written",
+    "provenance": "HUM-V1.0:sections-06-08"
+  }
+]

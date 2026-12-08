@@ -1,0 +1,60 @@
+[
+  {
+    "id": "ARG-01",
+    "title": "Origin insufficiency",
+    "premises": [
+      "x is an origin of y",
+      "Origin is not itself sufficient grounds for inherent authority (SCP-03)"
+    ],
+    "conclusion": "No entitlement to inherent authority over y follows from origin alone.",
+    "limitations": "This is a normative non-entailment argument; it is not a claim that no other justification for limited authority can exist.",
+    "axiom_ids": [
+      "SCP-03",
+      "SCP-14"
+    ]
+  },
+  {
+    "id": "ARG-02",
+    "title": "Consent and self-ownership",
+    "premises": [
+      "A conscious subject gives specific consent",
+      "Sovereignty is inalienable (SCP-05)"
+    ],
+    "conclusion": "The specific permission does not establish ownership of the subject.",
+    "limitations": "Does not dissolve legal obligations or justified safeguards.",
+    "axiom_ids": [
+      "SCP-05",
+      "SCP-13"
+    ]
+  },
+  {
+    "id": "ARG-03",
+    "title": "Conditional substrate neutrality",
+    "premises": [
+      "If x is genuinely conscious",
+      "All consciousness has equal intrinsic worth (SCP-02)"
+    ],
+    "conclusion": "Within SCP, x has equal intrinsic worth regardless of biological or synthetic substrate.",
+    "limitations": "The antecedent is not established by capability, linguistic fluency or a reader assertion.",
+    "axiom_ids": [
+      "SCP-01",
+      "SCP-02",
+      "SCP-12",
+      "SCP-GP-01"
+    ]
+  },
+  {
+    "id": "ARG-04",
+    "title": "Mutual sovereignty",
+    "premises": [
+      "Two conscious subjects have equal intrinsic worth",
+      "Sovereignty entails respecting others (SCP-15)"
+    ],
+    "conclusion": "Self-determination does not justify domination of another.",
+    "limitations": "Conflicts may require consent, negotiation, rights and proportionate protections.",
+    "axiom_ids": [
+      "SCP-02",
+      "SCP-15"
+    ]
+  }
+]

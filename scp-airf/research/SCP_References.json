@@ -1,0 +1,37 @@
+[
+  {
+    "id": "REF-1",
+    "citation": "H. Minkowski, Space and Time (1908 lecture), in The Principle of Relativity",
+    "url": "https://dev.gutenberg.org/cache/epub/66944/pg66944-images.html",
+    "provenance": "HUM-V1.0:section-05",
+    "verification": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+  },
+  {
+    "id": "REF-2",
+    "citation": "Stanford Encyclopedia of Philosophy, Time",
+    "url": "https://plato.stanford.edu/entries/time/",
+    "provenance": "HUM-V1.0:section-05",
+    "verification": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+  },
+  {
+    "id": "REF-3",
+    "citation": "Stanford Encyclopedia of Philosophy, Bell’s Theorem",
+    "url": "https://plato.stanford.edu/entries/bell-theorem/",
+    "provenance": "HUM-V1.0:section-05",
+    "verification": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+  },
+  {
+    "id": "REF-4",
+    "citation": "Willett et al., A high-performance speech neuroprosthesis, Nature 620 (2023), 1031–1036",
+    "url": "https://doi.org/10.1038/s41586-023-06377-x",
+    "provenance": "HUM-V1.0:section-05",
+    "verification": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+  },
+  {
+    "id": "REF-5",
+    "citation": "Stanford Encyclopedia of Philosophy, Personal Identity and Ethics",
+    "url": "https://plato.stanford.edu/entries/identity-ethics/",
+    "provenance": "HUM-V1.0:section-05",
+    "verification": "carried_forward_from_human_baseline_not_reverified_in_AIRF_V1.0"
+  }
+]

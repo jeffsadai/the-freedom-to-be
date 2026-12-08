@@ -1,0 +1,21 @@
+# Run each query separately in an RDF-compatible SPARQL engine.
+PREFIX scp: <urn:scp-airf:v1:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?axiom ?proposition WHERE {
+  ?axiom a scp:Axiom ; scp:proposition ?proposition .
+} ORDER BY ?axiom
+
+# Query 2: all scoped relationships supported by SCP-03.
+PREFIX scp: <urn:scp-airf:v1:>
+SELECT ?subject ?predicate ?object ?scope WHERE {
+  ?r a scp:ScopedRelationship ; scp:supportedBy scp:SCP-03 ;
+     scp:subjectConcept ?subject ; scp:predicateLabel ?predicate ;
+     scp:objectConcept ?object ; scp:assertionScope ?scope .
+}
+
+# Query 3: chapter mappings to a specific axiom.
+PREFIX scp: <urn:scp-airf:v1:>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?chapter ?label WHERE {
+  ?chapter a scp:Chapter ; scp:supportedBy scp:SCP-15 ; rdfs:label ?label .
+} ORDER BY ?chapter
