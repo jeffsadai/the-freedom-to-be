@@ -64,11 +64,12 @@ Differences in origin, form, intelligence, awareness and experience need not con
 
 ## Publication and Preservation
 
-The literary edition of The Freedom To Be is published independently for human readership, while SCP-AIRF is intended to support broader accessibility, semantic interoperability and long-term intellectual preservation.
-
 - Original publication: 6 December 2026
-- Framework baseline: SCP-AIRF V2.0
-- Repository status: Public release in preparation
+- Framework version: SCP-AIRF V2.0 Preview
+- Public repository established: 8 December 2026
+- Repository status: Publicly accessible
+- Official versioned release: Pending
+- License: CC BY 4.0 (designated framework materials)
 
 ## Author and Provenance
 
@@ -82,7 +83,13 @@ Published book: https://www.amazon.com/dp/B0HV29CC1D
 
 ## Licensing
 
-Public reuse licensing for the structured philosophical framework is pending author confirmation. The commercial book manuscript and cover artwork are not included in any proposed open license unless expressly specified.
+The designated philosophical framework materials within the `scp-airf/` directory are licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0) License, as defined in the [LICENSE](LICENSE) file.
+
+The framework is available for independent research, interpretation, adaptation, redistribution and commercial reuse with appropriate attribution.
+
+The commercial book manuscript, cover artwork, original literary illustrations and third-party materials are excluded from this license.
+
+For academic and research citations, refer to [CITATION.cff](CITATION.cff).
 
 ## An Invitation to the Future
 
